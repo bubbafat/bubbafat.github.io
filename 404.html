@@ -33,3 +33,20 @@ featured_image: /images/demo/about.jpg
 	</div>	
 </section>
 
+
+{% comment %}
+  Last resort for old WordPress addresses that have no forwarding page of
+  their own: a post address with an unexpected date, or a listing page.
+{% endcomment %}
+<script>
+(function () {
+	var posts = {{ site.posts | map: "url" | jsonify }};
+	var path = location.pathname.toLowerCase().replace(/\/+$/, '');
+	var dated = path.match(/^\/\d{4}\/\d{2}\/\d{2}\/([^\/]+)/);
+	if (dated && posts.indexOf('/blog/' + dated[1]) > -1) {
+		location.replace('/blog/' + dated[1]);
+	} else if (/^\/(category|tag|author|page|archive)(\/|$)/.test(path)) {
+		location.replace('/');
+	}
+})();
+</script>
