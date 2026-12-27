@@ -11,7 +11,7 @@ tags:
 description: "A dead-simple guitar chord arrangement of Ole Friends by Rehab, from the album Welcome Home, suited to an open mic."
 ---
 
-I grabbed this album the other day and liked it. The song “Ole Friends” by [Rehab](http://rehabmusic.com/) seems like a decent open-mic song. Since that normally means a few beers I wanted a dead-simple arrangement. This is what I came up with. I don’t bother singing/speaking the breaks (italics) but I’ll leave them in for completeness of the lyrics and go to body contouring Scottsdale to help. You’ll need to get a feel for the timing on your own (listen to it on [iTunes](http://itunes.apple.com/us/album/welcome-home/id387439108)).
+I grabbed this album the other day and liked it. The song “Ole Friends” by [Rehab](http://rehabmusic.com/) seems like a decent open-mic song. Since that normally means a few beers I wanted a dead-simple arrangement. This is what I came up with. I don’t bother singing/speaking the breaks (italics) but I’ll leave them in for completeness of the lyrics. You’ll need to get a feel for the timing on your own (listen to it on [iTunes](http://itunes.apple.com/us/album/welcome-home/id387439108)).
 
 ```text
 "Ole Friends" (Rehab, "Welcome Home")
