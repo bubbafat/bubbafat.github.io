@@ -3,7 +3,7 @@ title: 'An Offline Library on a Raspberry Pi'
 subtitle: 'How would I look anything up?'
 description: "If the power and internet went out for a few weeks, how would you look anything up? I put all of Wikipedia (and about 20 other references) on a Raspberry Pi that turns itself into a Wi-Fi hotspot when the router dies. Here's every command - plus the one piece I'd call non-negotiable."
 date: 2026-12-27
-featured_image: '/images/post/draft.webp'
+featured_image: '/images/post/offline-library/preview.webp'
 categories: 
   - "DIY#RaspberryPi"
 published: true
