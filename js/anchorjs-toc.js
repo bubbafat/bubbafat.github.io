@@ -8,7 +8,9 @@ function generateTableOfContents(els) {
   		anchoredElHref,
 			ul = document.createElement('UL');
 
-  document.getElementById('table-of-contents').appendChild(ul);
+  var toc = document.querySelector('#table-of-contents .toc__inner');
+	if (!toc) return;
+	toc.appendChild(ul);
 
 	for (var i = 0; i < els.length; i++) {
   	anchoredElText = els[i].textContent;

@@ -14,6 +14,15 @@
 	}
 }
 
+// An 854px text column inside the article's padding
+.hero--single .wrap,
+.single .wrap {
+
+	@include mq(laptop) {
+		max-width: 1014px;
+	}
+}
+
 .single {
 	margin-top: 0;
 	padding-bottom: 40px;
@@ -285,5 +294,57 @@
 		left: 0;
 		width: 100%;
 		height: 100%;
+	}
+}
+
+// Code is darker than body text so it stays readable on its gray block
+pre,
+code {
+	color: $text-dark-color;
+}
+
+// Copy button added to code blocks by js/copy-code.js
+.code-block {
+	position: relative;
+}
+
+// Leave a strip above the code for the button. The extra .page__content
+// outranks the existing .highlight padding rules.
+.page__content .code-block {
+	pre.highlight,
+	> pre {
+		padding-top: 52px;
+	}
+}
+
+.code-block__copy {
+	position: absolute;
+	top: 8px;
+	right: 8px;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	min-height: 36px;
+	padding: 0 12px;
+	border: 1px solid $border-color;
+	border-radius: 4px;
+	background: $background-color;
+	color: $text-dark-color;
+	font: #{$bold-weight} 14px $body-font;
+	cursor: pointer;
+
+	&:hover,
+	&:focus-visible {
+		border-color: $accent-color;
+	}
+
+	svg {
+		width: 16px;
+		height: 16px;
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 2;
+		stroke-linecap: round;
+		stroke-linejoin: round;
 	}
 }
