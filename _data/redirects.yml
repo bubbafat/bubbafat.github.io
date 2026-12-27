@@ -1,0 +1,55 @@
+# Old address: new address. One forwarding page is built for each line.
+# Old WordPress post addresses (/YYYY/MM/DD/slug/) are not listed here;
+# _plugins/redirects.rb builds those from the posts themselves.
+
+# Pages removed when the header was simplified
+/about/: /
+/contact/: /
+/projects/: /
+/project/training-whats-happening/: /blog/pluralsight-training-content
+/project/recording-setup-hardware-and-software/: /blog/audio-recording-setup
+
+# Old WordPress listings that still get visits
+/archive/: /
+/page/2/: /
+/page/3/: /
+/page/5/: /
+/page/20/: /
+/author/admin/: /
+/author/robert/: /
+/category/data/: /
+/category/data/logi-analytics/: /blog/logi-analytics-choropleth-maps-using-shp-files-and-sql-data-layer
+/category/disney/: /
+/category/erlang/: /
+/category/guitar/: /blog/ole-friends-rehab-welcome-home-easy-guitar-chords
+/category/home-studio/: /
+/category/learning/: /
+/category/pluralsight/: /
+/category/programming/: /
+/category/programming/firebase/: /
+/category/programming/hoodie/: /
+/category/running/: /
+/category/scala/: /
+/category/spark/: /blog/sbt-exclude-slf4j-transitive-dependency
+/category/toothpaste-coffee/: /
+/category/training-tuesday/: /
+/category/uncategorized/: /
+/tag/azure/: /
+/tag/chords/: /blog/ole-friends-rehab-welcome-home-easy-guitar-chords
+/tag/data/: /
+/tag/diet-exercise-running-weight-loss/: /
+/tag/disney/: /
+/tag/encoding/: /blog/magic-cards-and-encoding-fun
+/tag/erlang/: /
+/tag/eunit/: /blog/startup-and-cleanup-functions-in-erlang-eunit-tests
+/tag/firebase/: /
+/tag/guitar/: /blog/ole-friends-rehab-welcome-home-easy-guitar-chords
+/tag/homestudio/: /
+/tag/log4net/: /blog/using-log4net-adonetappender-on-azure-with-an-mvc4-app-and-probably-others
+/tag/music/: /
+/tag/perforce/: /blog/lightweight-perforce-integration-in-visual-studio-2010
+/tag/programming/: /
+/tag/running/: /
+/tag/tab/: /blog/ole-friends-rehab-welcome-home-easy-guitar-chords
+/tag/tableau/: /blog/8-americans-are-refugees-in-australia
+/tag/vs2010/: /blog/lightweight-perforce-integration-in-visual-studio-2010
