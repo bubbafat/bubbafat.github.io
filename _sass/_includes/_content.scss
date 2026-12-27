@@ -348,3 +348,56 @@ code {
 		stroke-linejoin: round;
 	}
 }
+
+// - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Slim post header
+
+.single--post {
+	margin-top: 0;
+	padding-top: 30px;
+
+	.single-post {
+		margin-top: 0;
+	}
+}
+
+.post-header {
+	margin-bottom: 30px;
+
+	h1 {
+		margin: 0;
+	}
+
+	.post-header__date {
+		margin-top: 6px;
+		color: $text-medium-color;
+	}
+
+	.post-header__image {
+		display: block;
+		width: 100%;
+		height: 240px;
+		margin-top: 20px;
+		object-fit: cover;
+		border-radius: 4px;
+	}
+}
+
+// - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Harbor teal surround
+
+body,
+.single {
+	background: $hero-background-color;
+}
+
+// The comment widget draws dark text, so it needs a light panel behind it
+.comments {
+	margin-top: 30px;
+	padding: 1px 20px;
+	background: $background-color;
+}
+
+// Code a little larger, for reading commands on a big screen
+.page__content pre,
+.page__content pre code {
+	font-size: 15px;
+}

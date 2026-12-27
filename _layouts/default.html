@@ -29,7 +29,7 @@ layout: compress
 	<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
 	<link rel="manifest" href="/images/site.webmanifest">
 
-        <link rel="alternate" type="application/atom+xml" title="{{ site.title }} href="/feed.xml">
+        <link rel="alternate" type="application/atom+xml" title="{{ site.data.settings.basic_settings.site_title }}" href="{{ '/feed.xml' | relative_url }}">
 
 	<title>{% if page.url == "/" %}{{ site.data.settings.basic_settings.site_title }} – {{ page.title }}{% else %}{{ page.title }} – {{ site.data.settings.basic_settings.site_title }}{% endif %}</title>
 	<meta name="description" content="{{ page.description | strip_html | xml_escape }}">
@@ -138,9 +138,6 @@ layout: compress
 	  {% include breadcrumbs.html section='blog' title=page.title %}
 	{% endif %}
 
-	{% if dcurl contains "/project/" %}
-	  {% include breadcrumbs.html section='project' title=page.title %}
-	{% endif %}
 </body>
 
 </html>

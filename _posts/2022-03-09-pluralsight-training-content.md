@@ -9,7 +9,7 @@ featured_image: '/images/projects/training/screenshot.jpg'
 <h2>Pluralsight</h2>
 
 <h3>StringBuilder Internals</h3>
-<div>Status: In Progress</div>
+<div>Status: Complete</div>
 
 This course takes a deep dive into the .NET Framework StringBuilder class looking at how it works internally and how that knowledge can be leveraged to more effectively use them in your applications.
 

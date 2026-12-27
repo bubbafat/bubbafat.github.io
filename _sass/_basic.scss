@@ -167,28 +167,34 @@ ol {
   counter-reset: steps;
 }
 
-ol li {
+// Child selectors, so bullets nested inside a step are not numbered too
+ol > li {
   counter-increment: steps;
-  margin: 0.75em 2em;
+  position: relative;
+  margin: 0.75em 2em 0.75em 1em;
+  padding-left: 2.25em;
 }
 
-ol li::before {
-  content: counter(steps);
-  margin-right: 0.5rem;
-  margin-left: 1em; /* Also needed for space (tweak if needed) */
-  background: #ff6f00;
-  color: white;
-  width: 1.2em;
-  height: 1.2em;
-  border-radius: 50%;
-  display: inline-grid;
-  place-items: center;
-  line-height: 1.2em;
-  margin-left: -1.5em;
+// The number hangs in the margin, so wrapped lines and paragraphs line up.
+// Right-aligned in a fixed width, so one and two digits end at the same place.
+ol > li::before {
+  content: counter(steps) ".";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1.6em;
+  text-align: right;
+  color: #d56a0b;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
 }
 
-ol ol li::before {
-  background: darkorchid;
+ol > li > p:first-child {
+  margin-top: 0;
+}
+
+ol ol > li::before {
+  color: darkorchid;
 }
 
 ul li {
@@ -196,7 +202,7 @@ ul li {
 }
 
 ul li::marker {
-	color: #ff6f00;
+	color: #d56a0b;
 }
 
 ul ul li::marker {

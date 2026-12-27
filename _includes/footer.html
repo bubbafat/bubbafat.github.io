@@ -6,7 +6,7 @@
 
 		<div class="footer__copyright">
 			<span>© {{ 'now' | date: "%Y" }} <a href="{{ site.url }}" target="_blank">Robert Horvick</a></span>
-			 <span>build: <a href="https://github.com/bubbafat/bubbafat.github.io/commit/{{site.github.build_revision}}">{{site.github.build_revision}}</a></span>
+			 {% if site.build_revision %}<span>build: <a href="https://github.com/bubbafat/bubbafat.github.io/commit/{{ site.build_revision }}">{{ site.build_revision }}</a></span>{% endif %}
 		</div>
 
 		{% include socials.html %}

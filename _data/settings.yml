@@ -6,22 +6,13 @@ defaults:
   post_image: /images/post/defaultbg.webp
 
 header_settings:
+  name: Robert Horvick
+  tagline: Things I build, fix, and figure out
   logo_image: 
   logo_width: 200
 
-menu_settings:
-  menu_items:
-    - title: 'Projects'
-      url: '/projects/'
-    - title: 'Blog'
-      url: '/'
-    - title: 'About'
-      url: '/about'
-    - title: 'Contact'
-      url: '/contact'
-
 footer_settings:
-  footer_tagline: "Find a mistake? Please submit a PR on <a href='https://github.com/bubbafat/bubbafat.github.io'>github</a>"
+  footer_tagline: "<a href='https://github.com/bubbafat/bubbafat.github.io'>Find a mistake? Please submit a PR on GitHub</a>"
 
 hero_settings:
   overlay_opacity: 0.8
@@ -64,14 +55,14 @@ social_settings:
   linkedin_url: 'https://www.linkedin.com/in/roberthorvick/'
 
 color_settings:
-  background_color: '#ffffff'
-  background_alt_color: '#f4f5f6'
+  background_color: '#f3f4f2'
+  background_alt_color: '#e3e9e8'
   text_dark_color: '#2A2F36'
   text_medium_color: '#4A5560'
   text_light_color: '#ABB7B7'
-  accent_color: '#3498db'
-  border_color: '#dddddd'
-  hero_background_color: '#132930'
+  accent_color: '#007a78'
+  border_color: '#c3cecd'
+  hero_background_color: '#123c43'
   hero_text_color: '#ffffff'
   error_color: '#D64541'
 
