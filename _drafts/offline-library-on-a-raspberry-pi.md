@@ -23,6 +23,8 @@ How do you treat a bad burn? What's the oil spec for the generator? Is this mush
 
 I'm not building a bunker. But "what if the internet is gone for a month" turned out to be a great excuse to learn something, and I had a spare Raspberry Pi 4 sitting in a drawer.
 
+Outages weren't the only thing on my mind, though. I also wanted something I could take hiking, camping or just out on the road, and keep running for days off a power bank or solar. You don't need a disaster to lose the internet out there.
+
 You can buy a box that does this. I wanted to understand how it works - every piece of it - so that if something breaks when it matters, I can fix it.
 
 <h2>What You End Up With</h2>
@@ -30,14 +32,14 @@ You can buy a box that does this. I wanted to understand how it works - every pi
 - A Raspberry Pi serving all of English Wikipedia (with pictures), WikiMed, MedlinePlus, iFixit and about 20 other references, searchable from any browser
 - At home, it's just another device on your Wi-Fi at **http://library.local**
 - When your router dies, it turns itself into a Wi-Fi network called "Library" and any phone can browse **http://library**
-- A folder for your own PDFs (generator manual, insurance policies, that kind of thing)
+- A folder for your own PDFs (generator manual, that kind of thing)
 - Password SSH, so you can manage it from any phone or laptop when you need to
 
 All of it runs on about 5W, which means a power station or even a big USB-C power bank keeps it going for a long time.
 
 <h2>How Hard Is This?</h2>
 
-I'd call it 3/10. If you've flashed an SD card and typed a command into a terminal before, you're fine. Every command is below, ready to copy and paste, and every step ends with a check so you know it worked before moving on.
+I'd call it 3/10. If you've flashed an SD card and typed a command into a terminal before, you're fine. Every command is below, ready to copy and paste, and every step ends with a check so you know it worked before moving on. Heck, if you don't even care how it works, you can jump right to [this section](#just-want-it-installed) and it's pretty much an automated installation.
 
 Time-wise it's about an hour of hands-on work, then an overnight download. Wikipedia alone is around 118GB and pulling it over Wi-Fi took mine about 5 hours.
 
@@ -55,7 +57,7 @@ You don't need an Ethernet cable, a monitor or a keyboard. Everything happens ov
 
 {% include tip.html content="Big microSD cards are a favorite of counterfeiters. A fake 512GB card will happily accept a 118GB download and quietly corrupt it. If you want to be sure, test it with f3 before you start (on a Mac: brew install f3, then f3write and f3read)." %}
 
-<h2>Just Want It Installed?</h2>
+<h2 id="just-want-it-installed">Just Want It Installed?</h2>
 
 If you don't care how it works and just want the thing running, everything in this post is also in a GitHub repo with a one-command installer: [bubbafat/offline-library-pi](https://github.com/bubbafat/offline-library-pi).
 
@@ -120,7 +122,7 @@ A single dropped check doesn't count. The radio only switches after two misses i
    - SSH: enabled, with password authentication
 8. Write the card.
 
-_[Image: Imager's OS customization screen with the hostname set to library]_
+![Raspberry Pi Imager's username screen with the username set to library](/images/post/offline-library/imager-username.webp)
 
 I went with password login on purpose. In a real outage I want to be able to fix this from whatever device is charged - my phone, my wife's phone, an old laptop - without worrying about whether it has my SSH key on it.
 
@@ -732,15 +734,17 @@ http://library.local
 
 (Notice that's http, not https. There's no certificate, and it doesn't need one.)
 
-_[Image: the Kiwix home page showing the library's titles as tiles]_
+![The Kiwix home page at library.local showing the library's titles as tiles](/images/post/offline-library/library-home.webp)
 
 Each tile is one title. Click into one and use the search box at the top.
 
-_[Image: a Wikipedia article open in the library]_
+![The Post Disaster Resource Library open in the browser, listing its emergency guides](/images/post/offline-library/library-title.webp)
 
 <h3>Add your own documents</h3>
 
-The second container serves whatever you put in /srv/library/docs. I put in the manuals for our generator, furnace and radios, plus our insurance policies - basically anything I'd otherwise go looking for online.
+The second container serves whatever you put in /srv/library/docs. I put in the manuals for our generator, furnace and radios - basically anything I'd otherwise go looking for online.
+
+{% include tip.html content="Don't put anything private in this folder. The page on port 8081 has no password, so anyone on your home Wi-Fi or the Library hotspot can read whatever is in it." %}
 
 From your computer, copy files to the Pi:
 
@@ -785,8 +789,6 @@ But I wouldn't trust it until I'd watched it work. So let's break something on p
 3. On your phone, open the Wi-Fi settings. You should see a network called Library. Join it with the hotspot password.
 4. Open a browser and go to http://library. You should get the same home page you saw in Step 6.
 5. Try SSH from your phone or laptop: ssh library@10.42.0.1.
-
-_[Image: the phone's Wi-Fi list with the Library network showing]_
 
 {% include tip.html content="Your phone may complain that Library has no internet connection and offer to switch back to cellular. Tell it to stay connected. Everything you need is on the Pi." %}
 
