@@ -11,17 +11,17 @@
 .hero {
 	position: relative;
 	margin-top: 20px;
-	padding: 60px 0 100px;
+	padding: 24px 0 56px;
 	background: $hero-background-color;
 
 	@include mq(tabletp) {
 		margin-top: 25px;
-		padding: 120px 0 180px;
+		padding: 40px 0 80px;
 	}
 
 	@include mq(laptop) {
 		margin-top: 30px;
-		padding: 160px 0 220px;
+		padding: 50px 0 90px;
 	}
 
 	h1 {
