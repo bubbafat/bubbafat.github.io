@@ -1,3 +1,7 @@
+@use "sass:color";
+@use "variables" as *;
+@use "mixins" as *;
+
 	// - - - - - - - - - - - - - - - - - -
 
 // Basics
@@ -264,8 +268,8 @@ a {
 	}
 
 	&:hover {
-		background: adjust-color($accent-color,$hue:24);
-		border-color: adjust-color($accent-color,$hue:24);
+		background: color.adjust($accent-color,$hue:24);
+		border-color: color.adjust($accent-color,$hue:24);
 		color: $background-color;
 	}
 
