@@ -6,6 +6,7 @@ categories:
 tags: 
   - "perforce"
   - "vs2010"
+description: "Adding Perforce Add and Edit commands to Visual Studio 2010 as external tools, without source control bindings in the solution."
 ---
 
 This is something I’ve been doing to add very light-weight Perforce integration in Visual Studio 2010 without having to use source control bindings in the projects or solutions.

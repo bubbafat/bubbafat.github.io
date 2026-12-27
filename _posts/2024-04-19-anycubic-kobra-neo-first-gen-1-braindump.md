@@ -1,7 +1,7 @@
 ---
 title: 'Anycubic Kobra Neo (First Generation) Braindump'
 subtitle: 'A running history of issues and how I addressed them'
-description: 'Notes I took for myself that others might find helpful as well'
+description: "Notes on a first-generation Anycubic Kobra Neo 3D printer, starting with the screws and parts list you need when the hardware is missing."
 date: 2024-04-19
 featured_image: '/images/post/anycubic-kobra-neo.webp'
 categories: 

@@ -1,7 +1,7 @@
 ---
 title: 'Bambulab P1S Braindump'
 subtitle: 'A running history of issues and how I addressed them'
-description: 'Notes I took for myself that others might find helpful as well'
+description: "Notes on the Bambu Lab P1S 3D printer, including the HMS_WARN_07ff_2000_0002_0004 error after printing TPU without the AMS."
 date: 2024-04-19
 featured_image: '/images/post/bambulab-p1s-with-ams.webp'
 categories: 

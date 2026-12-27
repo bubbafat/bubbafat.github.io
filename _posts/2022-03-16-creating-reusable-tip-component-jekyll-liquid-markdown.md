@@ -1,7 +1,7 @@
 ---
 title: 'Creating a Reusable Tip Component for Jekyll'
 subtitle: 'A reusable and customizable component for displaying tips or other callouts'
-description: 'Using Jekyll (liquid + markdown) and Font Awesome'
+description: "How to build a reusable tip callout box for a Jekyll blog using a Liquid include, a little CSS and a Font Awesome icon."
 date: 2022-03-16
 featured_image: '/images/post/jekyll-tips.webp'
 categories: 

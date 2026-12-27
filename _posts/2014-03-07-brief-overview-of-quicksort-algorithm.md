@@ -3,6 +3,7 @@ title: "Quicksort: A Brief Overview"
 date: "2014-03-07"
 categories: 
   - "programming"
+description: "How quicksort works, step by step with pictures and an animated video: pick a partition point, move values to either side, repeat."
 ---
 
 Quicksort is pretty much _the_ general purpose sorting algorithm. Sure, it's not the best choice in all cases but it is a great starting point in most cases.

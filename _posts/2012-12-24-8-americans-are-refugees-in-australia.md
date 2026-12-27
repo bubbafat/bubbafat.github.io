@@ -6,6 +6,7 @@ categories:
 tags: 
   - "data"
   - "tableau"
+description: "A Tableau visualization of UNHCR refugee data by country of asylum, built while learning how actions and filters work."
 ---
 
 **Update:** I learned how to do what I wanted but the answer sucks. Thankfully in version 8 the story is much better. So for version 7 I used a duplicated data source with distinct global filters.

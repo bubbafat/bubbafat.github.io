@@ -5,6 +5,7 @@ categories:
   - "data"
   - "programming"
 featured_image: '/images/archive/hadoop-ballons.webp'
+description: "Installing a three-node Hadoop cluster on Azure virtual machines with Syncfusion's Big Data Platform, including the problems I hit."
 ---
 
 This week SyncFusion announced their new [Big Data platform](http://syncfusion.com/products/big-data) - basically it is Hadoop in an easy to install, configure and monitor format. You can also [go here](https://www.couchbase.com/resources/why-nosql) for more information on Hadoop, Couchbase. MongoDB and other kinds of NoSQL database.

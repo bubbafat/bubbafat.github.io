@@ -3,6 +3,7 @@ title: "Optimizing site behavior based on observed performance"
 date: "2013-07-03"
 categories: 
   - "programming"
+description: "A possibly terrible idea: measure how long each request in a session takes and serve a lighter site to visitors on slow connections."
 ---
 
 ![A woman crouched on a subway platform with her head in her hand, waiting for a train](/images/archive/waiting.webp)

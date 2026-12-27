@@ -4,6 +4,7 @@ date: "2014-03-11"
 categories: 
   - "learning"
   - "programming"
+description: "A review of Dan Appleman's Pluralsight course Force.com for .NET Developers, from a .NET developer with a little Force.com exposure."
 ---
 
 [Force.com for .NET Developers](http://pluralsight.com/training/Courses/TableOfContents/forcedotcom-dotnet-developers) is a Pluralsight course by [Dan Appleman](http://pluralsight.com/training/Authors/Details/dan-appleman).

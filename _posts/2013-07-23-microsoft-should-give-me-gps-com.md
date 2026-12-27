@@ -3,6 +3,7 @@ title: "Microsoft: give me gps.com"
 date: "2013-07-23"
 categories: 
   - "ifixedit"
+description: "The history of gps.com, from Great Plains Software in 1997 to a neglected Microsoft domain, and my modest proposal for what to do with it."
 ---
 
 After 12 years of mis-management it is clear to me that Microsoft has no clue what to do with this domain. I will help them solve this problem - and I won't profit from it at all.

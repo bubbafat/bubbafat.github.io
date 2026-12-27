@@ -3,6 +3,7 @@ title: "Adding Firebase events to the .NET client"
 date: "2014-03-28"
 categories: 
   - "Programming#Firebase"
+description: "FirebaseSharp 1.0.0.2 adds real events: get notified when an item is added, removed or updated at a Firebase location from .NET."
 ---
 
 Version 1.0.0.2 of the Firebase .NET client library [FirebaseSharp](https://www.nuget.org/packages/FirebaseSharp/) has been released and includes a significant improvement - actual events when monitoring a location.

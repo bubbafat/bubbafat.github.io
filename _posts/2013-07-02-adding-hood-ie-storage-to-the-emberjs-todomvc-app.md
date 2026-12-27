@@ -4,6 +4,7 @@ date: "2013-07-02"
 categories: 
   - "hoodie"
 featured_image: '/images/archive/emberjs1-700x300.webp'
+description: "Swapping the EmberJS TodoMVC sample's storage for Hood.ie, what I changed, and how Ember compared with doing the same in AngularJS."
 ---
 
 [Yesterday]({{ site.url }}/blog/todomvc-angularjs-hood-ie-60-minutes-to-awesome "TodoMVC (AngularJS) + Hood.ie = 60 minutes to awesome") I took the AngularJS TodoMVC example and converted it to using Hood.ie for data storage and making it multi-user in the process. I was pretty impressed. Not with myself - but rather that despite myself, the task wasn't too bad.

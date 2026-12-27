@@ -3,6 +3,7 @@ title: "Disney's Twilight Zone Tower of Terror 10-Miler Training Plan"
 date: "2012-03-12"
 categories: 
   - "running"
+description: "My 28-week training plan for running Disney's Twilight Zone Tower of Terror 10-Miler, week by week."
 ---
 
 This is my training plan to get from where I am to where I need to be. I have just over 28 weeks to get ready and I’m pretty confident that I can do it. So here’s my plan (and for reference – the first Sunday was yesterday, March 11, and I did the prescribed 4-mile run). The sporadic off-days in week 2 and 3 are due to some travel I have planned. Luckily my anniversary and several relevant children’s birthdays all fall on the scheduled off-days.

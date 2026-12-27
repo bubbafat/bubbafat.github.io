@@ -4,6 +4,7 @@ date: "2014-03-26"
 featured_image: '/images/archive/Demo-of-Firebase-and-WPF-playing-together-using-the-FirebaseSharp-library.webp'
 categories: 
   - "Programming#Firebase"
+description: "Firebase had no .NET API, so I wrote one. An introduction to FirebaseSharp, with a real-time drawing sample and video."
 ---
 
 * * *

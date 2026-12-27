@@ -1,6 +1,7 @@
 ---
 title: "Algorithms and Data Structures book 2 - hot off the (digital) presses"
 date: "2013-02-19"
+description: "Data Structures Succinctly Part 2 is out from Syncfusion, covering skip lists, hash tables, heaps, priority queues, AVL trees and B-trees."
 ---
 
 Here's the link: a href="http://bit.ly/W6ROde">http://bit.ly/W6ROde

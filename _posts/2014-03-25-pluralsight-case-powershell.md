@@ -5,6 +5,7 @@ categories:
   - "pluralsight"
   - "training-tuesday"
 featured_image: '/images/archive/powershell.webp'
+description: "A review of Mark Minasi's Pluralsight course The Case for PowerShell, which is unusual for being recorded in front of a live audience."
 ---
 
 [The Case for PowerShell](http://pluralsight.com/training/Courses/TableOfContents/case-for-powershell) is a new Pluralsight course by [Mark Minasi](http://pluralsight.com/training/Authors/Details/mark-minasi) where he, not surprisingly, makes a case for PowerShell.

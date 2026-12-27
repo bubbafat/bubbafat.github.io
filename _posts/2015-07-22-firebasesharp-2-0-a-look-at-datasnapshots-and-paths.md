@@ -4,6 +4,7 @@ date: "2015-07-22"
 categories: 
   - "Programming#Firebase"
 featured_image: '/images/archive/camera.gif'
+description: "How data snapshots and paths work in FirebaseSharp 2.0: reading keys, values and child locations from a query callback in .NET."
 ---
 
 ## Data Snapshots

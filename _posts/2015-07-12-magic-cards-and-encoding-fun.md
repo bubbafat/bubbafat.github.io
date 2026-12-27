@@ -6,6 +6,7 @@ categories:
 tags: 
   - "encoding"
 featured_image: '/images/archive/cards.webp'
+description: "A puzzle about two magicians and a deck of cards, and my scheme for encoding a chosen card's value and suit in how the cards are ordered."
 ---
 
 When I was in 8th grade we had a school talent show – it wasn’t everyone-up-on-stage, but rather classrooms dedicated to certain talents. Music. Karate. Acting. Magic.

@@ -4,6 +4,7 @@ date: "2015-07-27"
 categories: 
   - "Programming#Firebase"
 featured_image: '/images/archive/alpha.webp'
+description: "FirebaseSharp 2 is in early alpha on NuGet. What's new, starting with strongly typed snapshot values."
 ---
 
 FirebaseSharp 2 has gone into an early alpha. This post is using version [2.0.1-alpha](https://www.nuget.org/packages/FirebaseSharp/2.0.1-alpha) - and the [latest package is always available on NuGet](https://www.nuget.org/packages/FirebaseSharp/). Just remember that because it is an alpha release you have to instruct nuget to get [pre-release packages](https://docs.nuget.org/create/versioning#installing-prerelease-packages).

@@ -1,7 +1,7 @@
 ---
 title: 'Conway''s Game of Life in 200 Lines of JavaScript+Jquery'
 subtitle: 'Learning about jQuery 16 years after everyone else'
-description: '200 lines of HTML and Javascript'
+description: "Conway's Game of Life in about 200 lines of HTML, JavaScript and jQuery, written as a first UI exercise. Includes a version you can run."
 date: 2022-03-30
 featured_image: '/images/post/2022-03-30/conways-life.webp'
 categories: 

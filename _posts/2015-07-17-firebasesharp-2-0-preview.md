@@ -3,6 +3,7 @@ title: "FirebaseSharp 2.0 - Preview"
 date: "2015-07-17"
 categories: 
   - "Programming#Firebase"
+description: "A first look at FirebaseSharp 2.0, a complete rewrite of the Firebase .NET client that mirrors the Node API, including caching and offline updates."
 ---
 
 I've been working on a complete rewrite of the FirebaseSharp API for a while now - plugging away here and there as time permitted - and I think I've finally hit a point where I should share some of the progress.

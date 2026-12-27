@@ -1,6 +1,7 @@
 ---
 title: "Alma (Quora) Heating Duct challenge ..."
 date: "2014-02-11"
+description: "How I solved the 2009 Alma Networks (now Quora) data center cooling duct challenge and cut the run time from two hours to two seconds."
 ---
 
 Back sometime around June 2009, Alma Networks (now Quora) had an interesting [programming challenge](https://web.archive.org/web/20090627214413/http://www.alma-networks.com/challenges/) - specifically the data center cooling challenge. I had some time to kill so I decided to tackle it.

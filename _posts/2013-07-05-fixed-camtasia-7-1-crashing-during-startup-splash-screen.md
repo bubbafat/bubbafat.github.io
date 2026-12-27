@@ -3,6 +3,7 @@ title: "Fixed: Camtasia 7.1 crashing during startup splash screen"
 date: "2013-07-05"
 categories: 
   - "ifixedit"
+description: "Camtasia 7.1 kept crashing at the splash screen. A log in the temp folder pointed at GoToMeeting's codec, and uninstalling GoToMeeting fixed it."
 ---
 
 I was having an issue where I would start Camtasia, the splash screen would come up and, about 90% of the time, the application would terminate. Sometimes it worked. Usually it didn't.

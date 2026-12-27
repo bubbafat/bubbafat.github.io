@@ -9,6 +9,7 @@ tags:
   - "music"
   - "photon"
   - "sonar"
+description: "Tracking down loud clicks and pops every half second when playing a MIDI keyboard through Cakewalk Sonar 8."
 ---
 
 I’m may not be the brightest bulb in the pack but I do know a couple-a-things about a buncha-stuff. One of those things is that when I plug a keyboard into my computer and open Cakewalk Sonar (8 Producer Trial) I expect to hear sounds. The other is that when I finally hear those sounds they shouldn’t be punctuated with a loud (louder than the audio being played) click ever half second or so.
