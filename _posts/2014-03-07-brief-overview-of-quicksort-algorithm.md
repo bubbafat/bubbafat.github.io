@@ -27,7 +27,7 @@ No problem. Let's work through the first iteration of the algorithm.
 
 We start with a range of unsorted data.
 
-![unsorted data width=](/images/archive/quicksort-start.webp)
+![Eight boxes holding the unsorted values 3, 8, 2, 1, 5, 4, 6, 7](/images/archive/quicksort-start.webp)
 
 The first thing we do is pick a partition point.
 
@@ -60,6 +60,6 @@ Uh, yeah ... that's the whole point! Quicksort is a divide and conquer algorithm
 
 Here's the whole process:
 
-<iframe src="//player.vimeo.com/video/88438734" width="600" height="336" frameborder="0" webkitallowfullscreen mozallowfullscreen="" allowfullscreen=""></iframe>
+<iframe title="Video: the whole quicksort process" src="//player.vimeo.com/video/88438734" width="600" height="336" frameborder="0" webkitallowfullscreen mozallowfullscreen="" allowfullscreen=""></iframe>
 
 [Animated Quicksort](http://vimeo.com/88438734) from [Robert Horvick](http://vimeo.com/user25733081) on [Vimeo](https://vimeo.com).

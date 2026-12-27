@@ -7,7 +7,7 @@ description: "Clean up unit test output by removing the SLF4J refernence from al
 featured_image: '/images/archive/sbt-after.webp'
 ---
 
-![](/images/archive/sbt-after.webp)
+![Terminal showing clean sbt test output after the logging change](/images/archive/sbt-after.webp)
 
 ## Implied Header
 

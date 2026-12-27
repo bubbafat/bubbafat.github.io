@@ -39,7 +39,7 @@ All of it runs on about 5W, which means a power station or even a big USB-C powe
 
 <h2>How Hard Is This?</h2>
 
-I'd call it 3/10. If you've flashed an SD card and typed a command into a terminal before, you're fine. Every command is below, ready to copy and paste, and every step ends with a check so you know it worked before moving on. Heck, if you don't even care how it works, you can jump right to [this section](#just-want-it-installed) and it's pretty much an automated installation.
+I'd call it 3/10. If you've flashed an SD card and typed a command into a terminal before, you're fine. Every command is below, ready to copy and paste, and every step ends with a check so you know it worked before moving on. Heck, if you don't even care how it works, you can jump right to [the "Just Want It Installed?" section](#just-want-it-installed) and it's pretty much an automated installation.
 
 Time-wise it's about an hour of hands-on work, then an overnight download. Wikipedia alone is around 118GB and pulling it over Wi-Fi took mine about 5 hours.
 
@@ -128,7 +128,7 @@ I went with password login on purpose. In a real outage I want to be able to fix
 
 {% include tip.html content="Your Wi-Fi details go in now even though the hotspot comes later. The Pi uses your home network for setup and downloads, and only switches to the hotspot when it can't find it." %}
 
-<h4>Check</h4>
+<h3 class="h4 no-toc">Check</h3>
 
 Let Imager verify the card when it offers. When it says the write and verify are done, you're good. The card will look tiny on your computer afterward (it only shows the small boot partition). That's normal - the system grows to fill the whole card on first boot.
 
@@ -152,7 +152,7 @@ Once you're in, bring everything up to date. This takes a few minutes and ends w
 sudo apt update && sudo apt full-upgrade -y && sudo reboot
 ```
 
-<h4>Check</h4>
+<h3 class="h4 no-toc">Check</h3>
 
 After you SSH back in, run these three:
 
@@ -592,7 +592,7 @@ EOF
 KIT_EOF
 ```
 
-<h4>Check</h4>
+<h3 class="h4 no-toc">Check</h3>
 
 Make the scripts executable and list the folder:
 
@@ -632,7 +632,7 @@ When it finishes, reboot once:
 sudo reboot
 ```
 
-<h4>Check</h4>
+<h3 class="h4 no-toc">Check</h3>
 
 SSH back in and run:
 
@@ -697,7 +697,7 @@ That's 118GB at about 6.6 MB/s, or a little over 5 hours, for Wikipedia alone. T
 
 Now press Ctrl-b, then d. That detaches from tmux and leaves the download running. You can close the terminal, go to bed, whatever.
 
-<h4>Check</h4>
+<h3 class="h4 no-toc">Check</h3>
 
 Whenever you're curious:
 
@@ -760,7 +760,7 @@ sudo mv ~/*.pdf /srv/library/docs/
 
 Subfolders are fine. They show up at http://library.local:8081.
 
-<h4>Check</h4>
+<h3 class="h4 no-toc">Check</h3>
 
 Search for something real and specific, something you'd actually need in an outage. If the article comes up with its pictures, you're done with the hard part.
 

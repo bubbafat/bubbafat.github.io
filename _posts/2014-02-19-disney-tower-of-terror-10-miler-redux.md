@@ -15,4 +15,4 @@ Since I have 32 weeks to prepare I am breaking it up into two distinct training 
 
 Weeks 13-29 will be a half-marathon program (also from Garmin).
 
-Along the way I plan to start hashing again (the [Carolina Larrikins](http://www.carolinalarrikins.com/) are a great group). Really bored? Want to feel better about yourself? You can follow my runs [here](http://connect.garmin.com/profile/bubbafat).
+Along the way I plan to start hashing again (the [Carolina Larrikins](http://www.carolinalarrikins.com/) are a great group). Really bored? Want to feel better about yourself? You can [follow my runs on Garmin Connect](http://connect.garmin.com/profile/bubbafat).

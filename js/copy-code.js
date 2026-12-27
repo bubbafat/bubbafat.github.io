@@ -60,4 +60,26 @@
 
 		block.appendChild(button);
 	});
+
+	function markScrollable() {
+		document.querySelectorAll('.page__content pre').forEach(function (pre) {
+			if (pre.scrollWidth > pre.clientWidth) {
+				pre.setAttribute('tabindex', '0');
+				pre.setAttribute('role', 'region');
+				pre.setAttribute('aria-label', 'Code sample, scrolls sideways');
+			} else {
+				pre.removeAttribute('tabindex');
+				pre.removeAttribute('role');
+				pre.removeAttribute('aria-label');
+			}
+		});
+	}
+
+	var resizeTimer;
+	window.addEventListener('resize', function () {
+		clearTimeout(resizeTimer);
+		resizeTimer = setTimeout(markScrollable, 200);
+	});
+	window.addEventListener('load', markScrollable);
+	markScrollable();
 })();

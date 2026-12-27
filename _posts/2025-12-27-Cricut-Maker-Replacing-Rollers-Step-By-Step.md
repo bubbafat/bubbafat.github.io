@@ -39,13 +39,13 @@ Optionally, it will be helpful to have magnetic screw storage so during the disa
 
 Open the lid and using a jimmy tool (or flat-head screwdriver), pry up the plastic strip
 
-![Image showing the cover to remove on a Cricut Maker](/images/post/cricutrollers/lid-cover.webp) 
+![An open Cricut Maker with a red oval around the plastic cover strip at the base of the lid](/images/post/cricutrollers/lid-cover.webp) 
 
 Use the jimmy tool to pry this up. It is held in place by tension and some plastic nubs. Go slow, don't muscle it or you might break them off.
 
 Once you have them off you'll see four screws with a torx head. These are holding the lid onto the body. Remove them.
 
-![Image of the lid screws removed](/images/post/cricutrollers/lid-screws-removed.webp)
+![Close-up of the lid hinge with the cover strip off, showing the screw posts](/images/post/cricutrollers/lid-screws-removed.webp)
 
 With the screws removed the lid will now lift off. It is held in place by those four screws and some alignment tabs. Just carefully lift it up - it will come out easily.
 
@@ -55,7 +55,7 @@ Now we need to remove the 4 bottom screws that are hidden underneath the rubber 
 
 Using the jimmy tool (or a screwdriver), gently remove the four feet (they are not glued down - just a tension fit). Under each foot is a Phillips-head screw. Go ahead and remove those.
 
-![Image of the feet removed](/images/post/cricutrollers/feet-removed.webp)
+![A bottom corner of the Cricut Maker with two feet removed, showing the screws underneath](/images/post/cricutrollers/feet-removed.webp)
 
 Do not try to remove the top yet! It's about to get annoying.
 
@@ -69,7 +69,7 @@ The screws are inside the cutting bay at vaguely the locations shown.
 
 Here are some of them - they are not all easy (or even possible) to see. You might need to use your fingers to find a few and you will need to move the cutting head as it will cover at least once no matter where it is.
 
-![Image of the interior screws](/images/post/cricutrollers/interior-screws.webp)
+![Inside the Cricut Maker, two screws on the rail circled in red](/images/post/cricutrollers/interior-screws.webp)
 
 {% include tip.html content="Keep that Advil nearby. It's harder getting them back in." %}
 
@@ -85,7 +85,7 @@ With the lid removed it's time to get the bar out.
 
 {% include tip.html content="This might be a good time to put on those glasses - we don't want anything flying into your eyes." %}
 
-![Image of the feet removed](/images/post/cricutrollers/right-side-assembled.webp)
+![The right side of the Cricut Maker with its cover off, with arrows labelling the spring, e-clip and bracket](/images/post/cricutrollers/right-side-assembled.webp)
 
 First, use your needle-nose pliers to remove the spring. Grasp it at the top and lift it up to unhook it from the frame. It will take some strength. Just be careful not to let it go flying. 
 

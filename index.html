@@ -9,6 +9,8 @@ featured_image: /images/home/blogbg.webp
 
 	<div class="wrap">
 
+		<h1 class="visually-hidden">{% if paginator.page > 1 %}Blog posts, page {{ paginator.page }}{% else %}Blog posts{% endif %}</h1>
+
 		{% for post in paginator.posts %}
 
 		<article class="post">

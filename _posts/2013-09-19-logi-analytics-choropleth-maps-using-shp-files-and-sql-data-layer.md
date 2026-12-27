@@ -23,7 +23,7 @@ c:\spatial\states\tl_2013_us_state.shp
 c:\spatial\states\tl_2013_us_state.shp.xml
 c:\spatial\states\tl_2013_us_state.shx
 
-_NOTE: The US Census Bureau has some great data [here](http://www.census.gov/geo/maps-data/data/tiger-geodatabases.html)._
+_NOTE: The [US Census Bureau has some great data](http://www.census.gov/geo/maps-data/data/tiger-geodatabases.html)._
 
 ## Load your data into SQL
 
@@ -44,7 +44,7 @@ _NOTE: The US Census Bureau has some great data [here](http://www.census.gov/geo
     
     The window should now look like this:
     
-    ![spatialtool](/images/archive/spatialtool.webp)
+    ![Shapefile Uploader for SQL Server 2008 loading a US states shapefile into a States table as geography with SRID 4326](/images/archive/spatialtool.webp)
 7. Click "Upload to Database" - a progress bar will appear at the bottom of the window and 56 (when I ran it) geographies will be uploaded.
 
 You should have 56 rows of data in the States table. Go check!
@@ -65,7 +65,7 @@ But go look at our States..geography column - it is not a string. Well ... maybe
 
 select geography.STAsText() from States
 
-![STAsText](/images/archive/STAsText.webp)
+![Query results for select geography.STAsText() from States, listing POLYGON and MULTIPOLYGON rows](/images/archive/STAsText.webp)
 
 There are two types of results:
 
@@ -97,7 +97,7 @@ Now we need to convert the States..geography data into the Logi-compatible forma
 
 I connect LinqPAD to SQL using this connection definition:
 
-![spatial-connection](/images/archive/spatial-connection.webp)
+![LINQ to SQL Connection dialog set to SQL Server on localhost with the Spatial database](/images/archive/spatial-connection.webp)
 
 _(SQL Server provider, Windows Authentication, Spatial database, all other defaults)_
 
@@ -166,7 +166,7 @@ So what did we do there?
 
 We created a Google Map (stateMap) and added a polygon layer to it (statePolygons). We added a SQL data layer under the polygons and are selecting back the id, state_id and rdCoordinates column. This is enough information for Logi to render the regions in Google Maps. Save and hit F5 and your map should look like this:
 
-![map-no-colors](/images/archive/map-no-colors.webp)
+![Map of North America with every US state outlined and filled in the same red](/images/archive/map-no-colors.webp)
 
 Awesome, right? Now let's add some colors.
 

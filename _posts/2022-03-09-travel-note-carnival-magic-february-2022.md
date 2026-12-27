@@ -133,30 +133,30 @@ At 1:30 the rooms were opened for access. Your key will be in a tamper-proof sea
 <h2>Pictures</h2>
 
 <div class="gallery" data-columns="2">
-	<img src="/images/cruise2022magic/82270189-A5A9-4790-AA34-0C5ED2207D4B.webp"/>
-	<img src="/images/cruise2022magic/9C8EA250-A314-4450-899B-54BD8E79601B.webp"/>
-	<img src="/images/cruise2022magic/B6AFAA6D-A439-4744-B0E4-E5517A6F98C6.webp"/>
-	<img src="/images/cruise2022magic/C4A80E90-7C8B-45CA-9370-E8522540B369.webp"/>
-	<img src="/images/cruise2022magic/D77AAD56-AF27-4ECC-AEBD-A40BBD36FE01.webp"/>
-	<img src="/images/cruise2022magic/DEC80488-D779-43D2-9213-38D4BBD35473.webp"/>
-	<img src="/images/cruise2022magic/IMG_6335.webp"/>
-	<img src="/images/cruise2022magic/IMG_6360.webp"/>
-	<img src="/images/cruise2022magic/IMG_6362.webp"/>
-	<img src="/images/cruise2022magic/IMG_6395.webp"/>
-	<img src="/images/cruise2022magic/IMG_6402.webp"/>
-	<img src="/images/cruise2022magic/IMG_6424.webp"/>
-	<img src="/images/cruise2022magic/IMG_6429.webp"/>
-	<img src="/images/cruise2022magic/IMG_6442.webp"/>
-	<img src="/images/cruise2022magic/IMG_6448.webp"/>
-	<img src="/images/cruise2022magic/IMG_6471.webp"/>
-	<img src="/images/cruise2022magic/IMG_6493.webp"/>
-	<img src="/images/cruise2022magic/IMG_6499.webp"/>
-	<img src="/images/cruise2022magic/IMG_6501.webp"/>
-	<img src="/images/cruise2022magic/IMG_6520.webp"/>
-	<img src="/images/cruise2022magic/IMG_6547.webp"/>
-	<img src="/images/cruise2022magic/IMG_6561.webp"/>
-	<img src="/images/cruise2022magic/IMG_6569.webp"/>
-	<img src="/images/cruise2022magic/IMG_6570.webp"/>
-	<img src="/images/cruise2022magic/IMG_6571.webp"/>
-	<img src="/images/cruise2022magic/IMG_6572.webp"/>
+	<img src="/images/cruise2022magic/82270189-A5A9-4790-AA34-0C5ED2207D4B.webp" alt="Green hills and a winding road on a narrow peninsula with ocean on both sides"/>
+	<img src="/images/cruise2022magic/9C8EA250-A314-4450-899B-54BD8E79601B.webp" alt="A stone sentry box with an iron gate on an old fortress wall"/>
+	<img src="/images/cruise2022magic/B6AFAA6D-A439-4744-B0E4-E5517A6F98C6.webp" alt="A paved walkway beside a tall stone fortress wall topped with a sentry box"/>
+	<img src="/images/cruise2022magic/C4A80E90-7C8B-45CA-9370-E8522540B369.webp" alt="An old stone city wall with a sentry box running along the water's edge"/>
+	<img src="/images/cruise2022magic/D77AAD56-AF27-4ECC-AEBD-A40BBD36FE01.webp" alt="A wet cobblestone street lined with pastel colonial buildings and parked cars"/>
+	<img src="/images/cruise2022magic/DEC80488-D779-43D2-9213-38D4BBD35473.webp" alt="Turquoise water and a distant beach town seen over a ship's railing"/>
+	<img src="/images/cruise2022magic/IMG_6335.webp" alt="Selfie of a smiling man and woman wearing bead necklaces in a red booth"/>
+	<img src="/images/cruise2022magic/IMG_6360.webp" alt="A green valley running down to a turquoise bay"/>
+	<img src="/images/cruise2022magic/IMG_6362.webp" alt="A bronze statue of a seated man on a hilltop overlooking the sea"/>
+	<img src="/images/cruise2022magic/IMG_6395.webp" alt="Chefs in tall white hats plating food beside a long table of dinner guests"/>
+	<img src="/images/cruise2022magic/IMG_6402.webp" alt="A coastal town at the foot of green mountains, seen across open water"/>
+	<img src="/images/cruise2022magic/IMG_6424.webp" alt="Moss-covered stone ruins of the Wingfield rum distillery, with stacked barrels and a wooden walkway"/>
+	<img src="/images/cruise2022magic/IMG_6429.webp" alt="Moss-covered stone ruins with round pits, seen from above"/>
+	<img src="/images/cruise2022magic/IMG_6442.webp" alt="A curved bay with breaking waves, a resort town and hillside houses"/>
+	<img src="/images/cruise2022magic/IMG_6448.webp" alt="Windblown selfie of a man and woman in sunglasses with a green peninsula behind them"/>
+	<img src="/images/cruise2022magic/IMG_6471.webp" alt="A narrow street of yellow, green and red colonial buildings"/>
+	<img src="/images/cruise2022magic/IMG_6493.webp" alt="An old stone city wall with a sentry box above the water, with a palm tree in front"/>
+	<img src="/images/cruise2022magic/IMG_6499.webp" alt="A fortress wall, a small pier and a sandy beach along a calm bay"/>
+	<img src="/images/cruise2022magic/IMG_6501.webp" alt="Selfie of a woman in a straw hat and a man in sunglasses on a sunny day"/>
+	<img src="/images/cruise2022magic/IMG_6520.webp" alt="A round sign for Mr. Weenie waffles showing a cartoon waffle on a stick wearing sunglasses"/>
+	<img src="/images/cruise2022magic/IMG_6547.webp" alt="A Carnival cruise ship docked beside a sandy beach with people swimming"/>
+	<img src="/images/cruise2022magic/IMG_6561.webp" alt="Clear turquoise water with a beach lined with umbrellas in the distance"/>
+	<img src="/images/cruise2022magic/IMG_6569.webp" alt="A cruise ship stateroom with a made bed, a towel animal and open suitcases"/>
+	<img src="/images/cruise2022magic/IMG_6570.webp" alt="The open balcony door of a stateroom looking out over the sea"/>
+	<img src="/images/cruise2022magic/IMG_6571.webp" alt="Open ocean seen over a balcony's wooden handrail"/>
+	<img src="/images/cruise2022magic/IMG_6572.webp" alt="Two blue deck chairs and a small table on a narrow stateroom balcony"/>
 </div>

@@ -20,7 +20,7 @@ Here is the current visualization. At the moment I'm only half-happy with it. Ri
 
 So here it is (updated)
 
-<iframe src="http://public.tableausoftware.com/views/Asylum2/RefugeesbyCountryofAsylum?:embed=y" height="875" width="650" frameborder="0" scrolling="no"></iframe>
+<iframe title="Interactive chart: refugees by country of asylum" src="http://public.tableausoftware.com/views/Asylum2/RefugeesbyCountryofAsylum?:embed=y" height="875" width="650" frameborder="0" scrolling="no"></iframe>
 
 Data source: [data.un.org](http://data.un.org/Data.aspx?d=UNHCR&f=indID%3aType-Ref#UNHCR)
 

@@ -6,7 +6,7 @@ categories:
 featured_image: '/images/archive/alpha.webp'
 ---
 
-FirebaseSharp 2 has gone into an early alpha. This post is using version [2.0.1-alpha](https://www.nuget.org/packages/FirebaseSharp/2.0.1-alpha) - and the latest package is always available [here](https://www.nuget.org/packages/FirebaseSharp/). Just remember that because it is an alpha release you have to instruct nuget to get [pre-release packages](https://docs.nuget.org/create/versioning#installing-prerelease-packages).
+FirebaseSharp 2 has gone into an early alpha. This post is using version [2.0.1-alpha](https://www.nuget.org/packages/FirebaseSharp/2.0.1-alpha) - and the [latest package is always available on NuGet](https://www.nuget.org/packages/FirebaseSharp/). Just remember that because it is an alpha release you have to instruct nuget to get [pre-release packages](https://docs.nuget.org/create/versioning#installing-prerelease-packages).
 
 Here are some of the latest changes...
 
@@ -90,7 +90,7 @@ using (var app = new FirebaseApp(new Uri("https://yourfirebase.url/")))
 
 And what did that push? Exactly what you'd expect:
 
-![addobjectresult](/images/archive/addobjectresult.webp)
+![Firebase data tree: people, then a generated key holding age 38 and a name with first Robert and last Horvick](/images/archive/addobjectresult.webp)
 
 ## Server Timestamps
 

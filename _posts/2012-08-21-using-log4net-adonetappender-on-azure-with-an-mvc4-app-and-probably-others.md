@@ -13,21 +13,21 @@ There are three setup steps:
 
 Once these are done you can use your logger.
 
-# Get log4net
+## Get log4net
 
 Use NuGet to get Log4Net.
 
-![image](/images/archive/image_thumb.webp "image")
+![NuGet package manager dialog showing the log4net package](/images/archive/image_thumb.webp)
 
-# Create a table on Azure
+## Create a table on Azure
 
 I created a table using the database management website – the database looks like this:
 
-![image](/images/archive/image_thumb1.webp "image")
+![Database table designer showing a Log table with ID, Date, Level, Message and Exception columns](/images/archive/image_thumb1.webp)
 
 It’s really important that the ID column be an Identity column – Azure DB requires clustered indexes.
 
-# Update your web.config
+## Update your web.config
 
 Add these to your web.config or app.config
 
@@ -84,7 +84,7 @@ And then this section
 
 Notice that the buffer size is set to 1 – this will flush after every log. Maybe change that to something larger when you go to scale.
 
-# Using the Logger
+## Using the Logger
 
 First initialize the logger. You can add this to whatever startup code you want (Global.asax.cs, OnStart, etc) …
 

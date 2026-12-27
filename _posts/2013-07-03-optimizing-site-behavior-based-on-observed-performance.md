@@ -5,7 +5,7 @@ categories:
   - "programming"
 ---
 
-![Waiting](/images/archive/waiting.webp)
+![A woman crouched on a subway platform with her head in her hand, waiting for a train](/images/archive/waiting.webp)
 
 ## Ready for a terrible idea?
 
@@ -33,6 +33,6 @@ I made a little app to do the first request tracking here: [http://192.241.199.1
 
 Do me a solid and click on the link?
 
-Oh, and not that it is really interesting, but the code is [here](https://github.com/bubbafat/loadtime "Code you don't care about").
+Oh, and not that it is really interesting, but [the code is on GitHub](https://github.com/bubbafat/loadtime "Code you don't care about").
 
 photo credit: [TheeErin](http://www.flickr.com/photos/theeerin/3719561835/) via [photopin](http://photopin.com) [cc](http://creativecommons.org/licenses/by-sa/2.0/)

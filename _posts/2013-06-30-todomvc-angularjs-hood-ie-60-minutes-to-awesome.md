@@ -5,7 +5,7 @@ categories:
   - "hoodie"
 ---
 
-### Hood.ie + TodoMVC - For More Best Power!
+## Hood.ie + TodoMVC - For More Best Power!
 
 Now that I have Hood.ie [working on my Windows 7]({{ site.url }}/blog/getting-hoodie-0-2-working-on-windows-7-x64) laptop, I wanted to get something going quickly to really see what was up. But I didn't want to go down a app-building yak-shaving path filled with time-sinks and bike sheds. So I did something else.
 
@@ -21,7 +21,7 @@ You can see the updated code on GitHub at [https://github.com/bubbafat/hoodieang
 
 Then it was just a few changes.
 
-#### Updating how items are saved
+### Updating how items are saved
 
 ```js
 todomvc.factory('todoStorage', function () {
@@ -54,7 +54,7 @@ These are the important points:
 4. I save using update. Since I know that findOrAdd ensured that the document exists in couch (let's be optimistic that nothing deleted it), I know I can just update it
 5. I return a promise from the getter. The save is async so this is necessary. We'll see the consumer change next.
 
-#### You said something about a consumer change?
+### You said something about a consumer change?
 
 Since the getter returns a promise, not the actual array, I needed to respect that promise on the calling side.
 
@@ -72,25 +72,25 @@ todomvc.controller('TodoCtrl', function TodoCtrl($scope, $location, todoStorage,
 
 The only change here is using the done method to get the results. Yeah, I'm being optimistic about it and not checking for failure.
 
-#### So how does it look?
+### So how does it look?
 
-![](/images/archive/todos.webp)
+![The TodoMVC todos app with three items, one of them completed](/images/archive/todos.webp)
 
 But what about the login stuff? Well ... I didn't make that pretty.
 
-![](/images/archive/save.webp)
+![Account menu reading Hello, robert Sign Out, with links to change password, change username and destroy account](/images/archive/save.webp)
 
 I just don't care.
 
-#### But how do I know it worked?
+### But how do I know it worked?
 
 Let's look at the CouchDB data ...
 
-![](/images/archive/couchdb-proof.webp)
+![CouchDB admin page showing the stored todo document and its fields](/images/archive/couchdb-proof.webp)
 
 There you go. You can see the user was created (we're in their database) and the document contains the todo items. Actually, it is missing one but that's just because of how I took the scre   en shots. Deal with it.
 
-#### But fast, right?
+### But fast, right?
 
 Hood.ie claims they enable people to do awesome things really fast. I'm paraphrasing (but just a little).
 

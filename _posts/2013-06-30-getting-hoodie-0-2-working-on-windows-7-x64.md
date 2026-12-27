@@ -5,14 +5,14 @@ categories:
   - "hoodie"
 ---
 
-![](/images/archive/ErHLRj7.webp)
+![Browser showing the Hoodie todo playground app running at 127.0.0.1:6001](/images/archive/ErHLRj7.webp)
 
 [Hood.ie](http://hood.ie) looks rad. I'm want to try it out. Problem is that I need to self-host for now and I'm on a Windows machine. Sure, I could go stand up one of my AWS instances or just piggy back on one in production but I'm kind of a masochist.
 
 So here's how I installed Hoodie on Windows 7.
 
-1. Read [this](http://hood.ie)
-2. Now go read [this part](http://hood.ie/#installation) again
+1. Read [the Hoodie site](http://hood.ie)
+2. Now go read [the installation part](http://hood.ie/#installation) again
 3. Install Node and CouchDB as the previous step said.
 4. Follow the rest of the setup steps on that page
 5. Complain that it did not work (here's where I save you some time...)
@@ -22,9 +22,9 @@ So here's how I installed Hoodie on Windows 7.
 
 So what was that all about?
 
-### mkdir is missing
+## mkdir is missing
 
-#### Hoodie issue [85](https://github.com/hoodiehq/hoodie-app/issues/85)
+### Hoodie issue [85](https://github.com/hoodiehq/hoodie-app/issues/85)
 
     Initializing...
     Error: spawn ENOENT
@@ -38,9 +38,9 @@ Install Cygwin like I said earlier. Validate that it is in your path by checking
 C:\hoodie\testapp>where mkdir.exe
 c:\cygwin\bin\mkdir.exe
 
-### CouchDB cannot be found
+## CouchDB cannot be found
 
-#### Hoodie issue [86](https://github.com/hoodiehq/hoodie-app/issues/86)
+### Hoodie issue [86](https://github.com/hoodiehq/hoodie-app/issues/86)
 
 Initializing...
 
@@ -64,7 +64,7 @@ Read the bug for more details, but the bottom line is that you need to set the C
 
 set COUCH_BIN=C:\Program Files (x86)\Apache Software Foundation\CouchDB\bin\erl.exe set COUCH_DEFAULT_INI=C:\Program Files (x86)\Apache Software Foundation\CouchDB\etc\couchdb\default.ini
 
-### And then there was light!
+## And then there was light!
 
     C:\Hoodie\todo>hoodie start
     npm info it worked if it ends with ok

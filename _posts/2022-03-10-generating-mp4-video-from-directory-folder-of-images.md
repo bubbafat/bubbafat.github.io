@@ -91,6 +91,6 @@ find gen-* -type d | xargs -I {} ffmpeg -framerate 30 -f image2 -s 1280x1280 -i 
 
 And the output is a video that does exactly what I had hoped.
 
-<iframe src="https://player.vimeo.com/video/686693998" width="640" height="640" frameborder="0" allowfullscreen></iframe>
+<iframe title="Video: the generated MP4" src="https://player.vimeo.com/video/686693998" width="640" height="640" frameborder="0" allowfullscreen></iframe>
 
 

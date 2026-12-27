@@ -7,7 +7,7 @@ categories:
 
 After 12 years of mis-management it is clear to me that Microsoft has no clue what to do with this domain. I will help them solve this problem - and I won't profit from it at all.
 
-### Why does Microsoft own gps.com?
+## Why does Microsoft own gps.com?
 
 Back in 1997 I was an intern at a company in Fargo, North Dakota - Great Plains Software. GPS. We owned gps.com. Makes sense.
 
@@ -27,7 +27,7 @@ Fast forward to 2013 and it seems like they forgot about it again. It goes nowhe
 
 Just. Gone.
 
-### What they _could_ do...
+## What they _could_ do...
 
 So, Microsoft ... here are a few ideas to make use of this domain name.
 
@@ -37,7 +37,7 @@ So, Microsoft ... here are a few ideas to make use of this domain name.
 
 I don't want you to do any of those.
 
-### Give it to me instead
+## Give it to me instead
 
 Here's the plan:
 

@@ -21,13 +21,15 @@ featured_image: /images/demo/about.jpg
 
 <section class="listing">
 	<div class="wrap">
+		<ul class="post-index">
 		{% for post in site.posts %}
 		  {% unless post.published == false %}
-		  	<h3>
+		  	<li class="h3">
 			    <a href="{{ site.url }}{{ post.url }}">{{ post.title }}</a>
-			</h3>
+			</li>
 		  {% endunless %}
 		{% endfor %}
+		</ul>
 	</div>	
 </section>
 

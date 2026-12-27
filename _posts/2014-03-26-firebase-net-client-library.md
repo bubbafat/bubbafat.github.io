@@ -159,6 +159,6 @@ The long and short of it is that my app looks like this:
 
 All those pixels came from Firebase and they update in real time. See... just check this video:
 
-<iframe src="//player.vimeo.com/video/90142319" width="500" height="281" frameborder="0" webkitallowfullscreen mozallowfullscreen="" allowfullscreen=""></iframe>
+<iframe title="Video: the Firebase drawing sample updating in real time" src="//player.vimeo.com/video/90142319" width="500" height="281" frameborder="0" webkitallowfullscreen mozallowfullscreen="" allowfullscreen=""></iframe>
 
 [Demo of Firebase and WPF playing together using the FirebaseSharp library](http://vimeo.com/90142319) from [Robert Horvick](http://vimeo.com/user25733081) on [Vimeo](https://vimeo.com).

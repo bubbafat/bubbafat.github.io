@@ -449,5 +449,5 @@ Now you just need to load the page, click start, and watch the show.
 
 ![30 second loop of Conway's Game of Life](/images/post/2022-03-30/conways-life.webp)
 
-And you can try it for yourself [here](/static/life.html){:target="_blank"}.
+And you can [try it for yourself](/static/life.html){:target="_blank"}.
 
