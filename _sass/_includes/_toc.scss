@@ -1,8 +1,9 @@
+@use "../variables" as *;
 @use "../mixins" as *;
 
 #table-of-contents {
-    background: #f9f9f9 none repeat scroll 0 0;
-    border: 1px solid #aaa;
+    background: $background-alt-color;
+    border: 1px solid $border-color;
     display: table;
     margin: 20px 0;
     padding: 10px;
@@ -33,7 +34,44 @@ li.toc-li-H2 {
 li.toc-li-H3 {
     margin-left: 2em;
     font-size: 85%;
-    filter: brightness(2.0);
+    opacity: 0.85;
+}
+
+li.toc-li--parent {
+    position: relative;
+    padding-right: 28px;
+}
+
+#table-of-contents li[hidden] {
+    display: none;
+}
+
+.toc__toggle {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+
+    // A chevron that points right when closed and down when open
+    &::before {
+        content: "";
+        display: inline-block;
+        width: 6px;
+        height: 6px;
+        border-right: 2px solid currentColor;
+        border-bottom: 2px solid currentColor;
+        transform: rotate(-45deg);
+    }
+
+    &[aria-expanded="true"]::before {
+        transform: rotate(45deg);
+    }
 }
 
 // When the margin is wide enough, the contents move into a sidebar that stays
@@ -59,16 +97,29 @@ li.toc-li-H3 {
         top: 20px;
         max-height: calc(100vh - 40px);
         overflow-y: auto;
+        scrollbar-width: thin;
+        scrollbar-color: rgba($hero-text-color, 0.3) transparent;
+    }
+
+    // The sidebar sits directly on the teal surround
+    #toc-header,
+    .toc__toggle,
+    #table-of-contents a {
+        color: rgba($hero-text-color, 0.88);
+    }
+
+    #table-of-contents a:hover {
+        color: $hero-text-color;
     }
 
     #toc-header {
-        font-size: 14px;
+        font-size: 16px;
     }
 
     #table-of-contents ul,
     #table-of-contents li {
         margin-top: 0;
-        font-size: 13px;
+        font-size: 15px;
         line-height: 1.4;
     }
 

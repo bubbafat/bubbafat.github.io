@@ -96,3 +96,20 @@
 		margin-top: 0;
 	}
 }
+
+// Light text on the teal surround
+.footer .footer__text,
+.footer .footer__copyright,
+.footer .footer__copyright a,
+.footer a {
+	color: rgba($hero-text-color, 0.8);
+
+	&:hover {
+		color: $hero-text-color;
+	}
+}
+
+.footer .socials__item__link {
+	background: rgba($hero-text-color, 0.85);
+	color: $hero-background-color;
+}

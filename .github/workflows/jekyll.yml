@@ -44,7 +44,9 @@ jobs:
         uses: actions/configure-pages@v6
       - name: Build with Jekyll
         # Outputs to the './_site' directory by default
-        run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
+        run: |
+          echo "build_revision: '${GITHUB_SHA::7}'" > "$RUNNER_TEMP/build.yml"
+          bundle exec jekyll build --config "_config.yml,$RUNNER_TEMP/build.yml" --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
           JEKYLL_ENV: production
       - name: Upload artifact

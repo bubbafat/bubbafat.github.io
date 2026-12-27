@@ -11,8 +11,6 @@ I do a meaningful amount of audio recording for personal and professional projec
 
 <h3>Signal Chain</h3>
 
-![dbx286s and Saphire 2i2](/images/projects/recording/dbx286s.webp)
-
 | Device | Connects To |
 |--------|-------------|
 | Shure SM7B | dbx286s |
@@ -60,28 +58,3 @@ Also a 2017 Macbook Pro.
 | Isolation | sE Electronics Reflecion Filter X Portable |
 
 I have treatments and isolation available but with the dbx286s I have not needed them in my current space.
-
-
-<div id="archives">
-  
-{% for category in site.categories %}
-  <div class="archive-group">
-    {% capture category_name %}{{ category | first }}{% endcapture %}
-    {% if category_name contains "Recording" %}
-    {% assign subcategory = category_name | split: "#" | slice: 1 %}
-    <div id="#{{ subcategory | slugize }}"></div>
-    <p></p>
-
-    <h3 class="category-head">{{ subcategory }}</h3>
-    <a name="{{ category_name | slugize }}"></a>
-    {% for post in site.categories[category_name] %}
-    <article class="archive-item">
-      <h4><a href="{{ site.baseurl }}{{ post.url }}">{{post.title}}</a> ({{post.date | split: " " | slice: 0}})</h4>
-    </article>
-    {% endfor %}
-  </div>
-  {% endif %}
-
-{% endfor %}
-
-</div>

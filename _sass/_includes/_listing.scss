@@ -199,3 +199,40 @@
 	text-align: right;
 	background: $text-dark-color;
 }
+
+// - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Below the header
+
+.listing.listing--band {
+	margin-top: 0;
+	padding-top: 30px;
+}
+
+// - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - On the teal surround
+
+.pagination .pagination__prev,
+.pagination .pagination__next {
+	background: $background-color;
+	color: $text-dark-color;
+
+	&:hover {
+		background: $background-alt-color;
+		color: $accent-color;
+	}
+}
+
+// A darker frame, so the text box stands out from it
+.listing .post__content-wrap {
+	background: #bfcfce;
+}
+
+@include mq(tabletl) {
+
+	.listing .post {
+		background: #bfcfce;
+	}
+}
+
+.listing .post__content,
+.listing .post:hover .post__content {
+	@include box-shadow(0, 8px, 22px, rgba(0,0,0,0.25));
+}
