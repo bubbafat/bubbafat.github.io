@@ -396,6 +396,61 @@ body,
 	background: $background-color;
 }
 
+// Other posts to read next, on the same light panel as the article
+.related {
+	margin-top: 30px;
+	padding: 20px;
+	background: $background-color;
+
+	@include mq(tabletp) {
+		padding: 28px 40px;
+	}
+
+	@include mq(tabletl) {
+		padding: 32px 60px;
+	}
+
+	@include mq(laptop) {
+		padding: 36px 80px;
+	}
+
+	h2 {
+		margin: 0 0 14px;
+	}
+}
+
+.related__list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+
+	li {
+		margin: 0 0 14px;
+		padding: 0;
+
+		&:last-child {
+			margin-bottom: 0;
+		}
+	}
+
+	// Cancel the site's own bullet on list items
+	li::before {
+		content: none;
+	}
+
+	// Underlined like links in the article
+	a {
+		font-family: $title-font;
+		font-weight: $bold-weight;
+		border-bottom: 2px solid $accent-color;
+	}
+
+	p {
+		margin: 4px 0 0;
+		color: $text-medium-color;
+	}
+}
+
 // Code a little larger, for reading commands on a big screen
 .page__content pre,
 .page__content pre code {

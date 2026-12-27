@@ -6,6 +6,9 @@ date: 2022-03-15
 featured_image: '/images/post/2022-03-15/matt-artz-7_zxKAWCDQI-unsplash.webp'
 categories: 
   - "Programming#Web"
+related:
+  - creating-animated-webp-files-using-img2webp
+  - generating-mp4-video-from-directory-folder-of-images
 ---
 
 {% include toc.html %}

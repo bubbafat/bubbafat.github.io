@@ -6,6 +6,9 @@ description: 'Using find, xargs, and ffmpeg to create an mp4 video from a folder
 featured_image: '/images/post/2022-03-10/preview.webp'
 categories: 
   - "Programming#Web"
+related:
+  - creating-animated-webp-files-using-img2webp
+  - converting-images-from-png-jpg-to-webp-and-resizing
 ---
 
 {% include toc.html %}
