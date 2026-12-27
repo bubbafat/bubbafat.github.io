@@ -6,6 +6,9 @@ date: 2022-03-17
 featured_image: '/images/post/gen100.webp'
 categories: 
   - "Programming#Web"
+related:
+  - converting-images-from-png-jpg-to-webp-and-resizing
+  - generating-mp4-video-from-directory-folder-of-images
 ---
 
 {% include toc.html %}

@@ -1,0 +1,76 @@
+{% comment %}
+  Up to three other posts to read next, picked in this order:
+    1. posts named in this post's own "related" list (file slugs, front matter)
+    2. posts in the same category
+    3. posts in the same group (the part of a category before the #)
+    4. posts in the same family: 3D printing and DIY share readers
+    5. the newest posts
+{% endcomment %}
+{% assign own_cats = "|" %}
+{% assign own_groups = "|" %}
+{% assign own_families = "|" %}
+{% for c in page.categories %}
+	{% assign cat = c | downcase %}
+	{% assign group = cat | split: "#" | first %}
+	{% assign family = group %}
+	{% if group == "3dprinting" or group == "diy" %}{% assign family = "maker" %}{% endif %}
+	{% assign own_cats = own_cats | append: cat | append: "|" %}
+	{% assign own_groups = own_groups | append: group | append: "|" %}
+	{% assign own_families = own_families | append: family | append: "|" %}
+{% endfor %}
+{% assign own_picks = "|" %}
+{% for slug in page.related %}{% assign own_picks = own_picks | append: "/blog/" | append: slug | append: "|" %}{% endfor %}
+
+{% assign same_cat = "" | split: "" %}
+{% assign same_group = "" | split: "" %}
+{% assign same_family = "" | split: "" %}
+{% assign picked = "" | split: "" %}
+{% assign newest = "" | split: "" %}
+{% for post in site.posts %}
+	{% if post.url == page.url or post.published == false %}{% continue %}{% endif %}
+	{% assign rank = 4 %}
+	{% for c in post.categories %}
+		{% assign cat = c | downcase %}
+		{% assign group = cat | split: "#" | first %}
+		{% assign family = group %}
+		{% if group == "3dprinting" or group == "diy" %}{% assign family = "maker" %}{% endif %}
+		{% assign cat_key = "|" | append: cat | append: "|" %}
+		{% assign group_key = "|" | append: group | append: "|" %}
+		{% assign family_key = "|" | append: family | append: "|" %}
+		{% if own_cats contains cat_key %}
+			{% assign rank = 1 %}
+		{% elsif own_groups contains group_key and rank > 2 %}
+			{% assign rank = 2 %}
+		{% elsif own_families contains family_key and rank > 3 %}
+			{% assign rank = 3 %}
+		{% endif %}
+	{% endfor %}
+	{% assign pick_key = "|" | append: post.url | append: "|" | downcase %}
+	{% assign own_picks_lc = own_picks | downcase %}
+	{% if own_picks_lc contains pick_key %}
+		{% assign picked = picked | push: post %}
+	{% elsif rank == 1 %}
+		{% assign same_cat = same_cat | push: post %}
+	{% elsif rank == 2 %}
+		{% assign same_group = same_group | push: post %}
+	{% elsif rank == 3 %}
+		{% assign same_family = same_family | push: post %}
+	{% elsif newest.size < 3 %}
+		{% assign newest = newest | push: post %}
+	{% endif %}
+{% endfor %}
+{% assign related = picked | concat: same_cat | concat: same_group | concat: same_family | concat: newest | slice: 0, 3 %}
+
+{% if related.size > 0 %}
+<aside class="related" aria-labelledby="related-heading">
+	<h2 id="related-heading" class="h3">Keep reading</h2>
+	<ul class="related__list">
+		{% for post in related %}
+		<li>
+			<a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+			{% if post.description %}<p>{{ post.description | strip_html | truncate: 170 }}</p>{% endif %}
+		</li>
+		{% endfor %}
+	</ul>
+</aside>
+{% endif %}
