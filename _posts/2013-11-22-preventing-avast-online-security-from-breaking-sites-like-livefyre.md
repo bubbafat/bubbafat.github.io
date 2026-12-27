@@ -30,6 +30,6 @@ Now it's time for a binary search. I disable half my extensions and found the pr
 
 Since it was between Buffer and avast! - I figured it must be avast trying to be helpful.
 
-I opened the extensions window and found the avast Extension and clicked on "Options" then I disabled the "Block social networks by default" option - and now LiveFyre works as expected. This problem can also happen if you are a victim of a cyberattack. To prevent this from happening, you can use [WAF](https://www.fortinet.com/products/web-application-firewall/fortiweb) to protect your business-critical web applications from attacks that target known and unknown vulnerabilities.
+I opened the extensions window and found the avast Extension and clicked on "Options" then I disabled the "Block social networks by default" option - and now LiveFyre works as expected.
 
 ![avast! Online Security settings with Block social networks by default unchecked, marked by a red arrow](/images/archive/avast-off.webp)
