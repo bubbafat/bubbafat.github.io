@@ -34,7 +34,7 @@ Here's a video of generation 1 - notice that there is a breeding zone highlighte
 
 With high genetic diversity there very few similar nodes, but the most common (2% of nodes) was:
 
-![Most common node structure in generation 1](/images/post/evolve/gen-1-graph.webp)
+![Most common node structure in generation 1: an inner node that feeds itself and a Move Random action](/images/post/evolve/gen-1-graph.webp)
 
 And after more generations (this is generation 1000 but it stablized far earlier).
 
@@ -56,7 +56,7 @@ A few things to notice in this video:
 
 The most common genetic structure is:
 
-![Most common node structure in generation 1](/images/post/evolve/gen-1000-graph.webp)
+![Most common node structure in generation 1000: two sensors and an inner node all feeding a Move West action](/images/post/evolve/gen-1000-graph.webp)
 
 This makes sense - to survive the nodes need to move to the west.  For most nodes that is the only survival trait that matters so it becomes the predominate trait quickly.
 

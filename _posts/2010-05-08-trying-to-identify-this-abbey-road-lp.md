@@ -18,10 +18,10 @@ What I know:
 
 Can anyone suggest where I can find more information about what variation I have and what it’s general value is (I’m not trying to sell it but I’m trying to get an inventory of what I have).
 
-![DSC05149 (600x450)](/images/archive/DSC05149600x450_thumb.webp "DSC05149 (600x450)")
+![Front cover of an Abbey Road LP, showing four men walking across a zebra crossing](/images/archive/DSC05149600x450_thumb.webp)
 
-![DSC05151 (600x450)](/images/archive/DSC05151600x450_thumb.webp "DSC05151 (600x450)")
+![Back cover of the LP, reading Beatles and Abbey Road above the track list](/images/archive/DSC05151600x450_thumb.webp)
 
-![DSC05152 (600x450)](/images/archive/DSC05152600x450_thumb.webp "DSC05152 (600x450)")
+![Side 1 record label: a green apple with Abbey Road, The Beatles, Stereo and catalog number SO-383](/images/archive/DSC05152600x450_thumb.webp)
 
-![DSC05153 (600x450)](/images/archive/DSC05153600x450_thumb.webp "DSC05153 (600x450)")
+![Side 2 record label: a sliced apple with the track list and catalog number SO-383](/images/archive/DSC05153600x450_thumb.webp)

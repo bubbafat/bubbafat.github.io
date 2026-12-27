@@ -25,7 +25,7 @@ Having them on the same virtual network is mandatory for them to communicate ove
 
 If you haven't used the Azure interface to create VM's before - this one minute video shows how it works.
 
-<iframe src="https://player.vimeo.com/video/127752937" width="500" height="249" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
+<iframe title="Video: creating a virtual machine in Azure" src="https://player.vimeo.com/video/127752937" width="500" height="249" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
 
 ## Step 2: Install the Hadoop Cluster Manager (and deal with a few bugs)
 
@@ -53,7 +53,7 @@ But wait ... it gets worse. Go ahead and install it now. I'll wait.
 
 Did it fix it? No. It didn't. Here's my attempt ...
 
-<iframe src="https://player.vimeo.com/video/127758046" width="500" height="281" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
+<iframe title="Video: my attempt to fix the problem" src="https://player.vimeo.com/video/127758046" width="500" height="281" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
 
 I spent quite a while digging into this. I ended up debugging and tracing all the API calls to figure out what file and registry probing that it might be doing (in case something changed about IIS Express or Server 2012 that might cause probing to fail). I assumed that this wasn't hit either because this combination of OS and tools is not supported or everyone always tested this with IIS pre-installed. So I fell back to ol' reliable.
 
@@ -69,19 +69,19 @@ I did not try installing the Windows web role ahead of time - but that might wor
 
 With the cluster manager now working you can open the management dashboard (opens in your default browser) and click the "Create" button to create a new cluster. Setup the cluster to communicate with the other virtual machines (which are all on the same virtual network per the VM configuration section) ...
 
- ![create-cluster](/images/archive/create-cluster.webp) 
+ ![The Create Cluster form with a cluster name and the IP addresses of the three nodes](/images/archive/create-cluster.webp) 
 
 Enter the IP addresses (10.0.0.4, 10.0.0.5, 10.0.0.6) and click "Next"
 
 This takes you to a page that, after a minute or two, tells you that the agents are not installed. This is correct. We have not installed them.
 
-![agent-not-installed](/images/archive/agent-not-installed.webp)
+![Node table where all three hosts show a red error that the Big Data agent is not installed](/images/archive/agent-not-installed.webp)
 
 So now go off and download the agent exe (from where you got the cluster manager) and install it on this VM. There are no options and the installation takes about 30 seconds. Once it is done click the refresh button on the line for the current VM (10.0.0.4 in my case).
 
 Now the client agent is working.
 
- ![install-agent](/images/archive/install-agent.webp) 
+ ![Node table where the first host shows Success and the other two still show the agent error](/images/archive/install-agent.webp) 
 
 Now go repeat this step on the other two VM's. Download and install the agent then come back and click "refresh". But don't get all excited yet. It still not going to work. You'll see this:
 
@@ -99,17 +99,17 @@ Then (for my sanity) I ran these commands (from and admin command prompt):
 
 Now try refreshing again.
 
- ![success](/images/archive/success.webp) Awesome! Click "Next" and wait for the package transfer (this takes several minutes)
+ ![Node table showing all three hosts with a Success validation status](/images/archive/success.webp) Awesome! Click "Next" and wait for the package transfer (this takes several minutes)
 
-![transfering-packages](/images/archive/transfering-packages.webp)
+![Cluster view with the first node transferring packages and the other two queued for installation](/images/archive/transfering-packages.webp)
 
 And then ensuring high availability goes for a while...
 
-![ensuring-high-availability](/images/archive/ensuring-high-availability.webp)
+![Cluster view with all three nodes enabling high availability](/images/archive/ensuring-high-availability.webp)
 
 And finally we're done.
 
-![all-working](/images/archive/all-working.webp)
+![Cluster view with all three nodes active and their Hadoop services listed](/images/archive/all-working.webp)
 
 ## What's Next?
 

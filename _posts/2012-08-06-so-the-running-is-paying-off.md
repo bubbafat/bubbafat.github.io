@@ -7,4 +7,4 @@ tags:
 
 I've been eating better and working out. I won't get into the details - but here's the current progress...
 
-![](/images/archive/contrast.webp "contrast")
+![Before and after photos: on the left a heavier man on a couch holding a red cup, on the right the same man, slimmer, taking a mirror selfie](/images/archive/contrast.webp)

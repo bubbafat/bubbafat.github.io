@@ -509,3 +509,66 @@ section {
 		@include translate(0,30px);
 	}
 }
+
+// Accessibility helpers
+
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+// Hidden until a keyboard user tabs to it
+.skip-link {
+	position: absolute;
+	top: 8px;
+	left: 8px;
+	z-index: 1000;
+	padding: 10px 16px;
+	background: #fff;
+	color: #123c43;
+	font-weight: 700;
+	border-radius: 4px;
+	transform: translateY(-200%);
+
+	&:focus {
+		transform: none;
+	}
+}
+
+// The skip link lands here; no ring around the whole page
+main:focus {
+	outline: none;
+}
+
+// A focus ring that shows on the light reading area and the teal surround
+:focus-visible {
+	outline: 3px solid #d56a0b;
+	outline-offset: 2px;
+}
+
+.post-index {
+	list-style: none;
+	padding: 0;
+
+	li {
+		margin: 20px 0;
+		font-family: $title-font;
+	}
+
+	li::marker {
+		content: none;
+	}
+
+	// The list sits directly on the teal surround
+	li,
+	a {
+		color: $hero-text-color;
+	}
+}

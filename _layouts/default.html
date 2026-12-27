@@ -98,6 +98,8 @@ layout: compress
 <body class="{% if site.data.settings.advanced_settings.loading_spinner == true %} loading {% endif %} {% if site.data.settings.advanced_settings.ajax_loading == true %} ajax-loading{% endif %}" data-site-url="{{ site.url }}" data-page-url="{{ page.url | replace: 'index.html', '' }}">
 
 
+	<a class="skip-link" href="#main">Skip to content</a>
+
 	{% include header.html %}
 
 
@@ -106,7 +108,7 @@ layout: compress
 	<div class="page-loader"></div>
 
 	
-	<div class="page">
+	<main id="main" class="page" tabindex="-1">
 
 		<div class="page__content" data-page-title="{% if page.url == '/' %}{{ site.data.settings.basic_settings.site_title }} – {{ page.title }}{% else %}{{ page.title }} – {{ site.data.settings.basic_settings.site_title }}{% endif %}">
 
@@ -114,7 +116,7 @@ layout: compress
 
 		</div>
 
-	</div>
+	</main>
 
 
 	{% include footer.html %}

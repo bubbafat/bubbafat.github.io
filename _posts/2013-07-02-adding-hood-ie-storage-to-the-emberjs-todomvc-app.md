@@ -3,26 +3,26 @@ title: "Adding Hood.ie storage to the EmberJS TodoMVC app"
 date: "2013-07-02"
 categories: 
   - "hoodie"
-featured_image: '/images/archive/emberjs1-700x300.jpg'
+featured_image: '/images/archive/emberjs1-700x300.webp'
 ---
 
 [Yesterday]({{ site.url }}/blog/todomvc-angularjs-hood-ie-60-minutes-to-awesome "TodoMVC (AngularJS) + Hood.ie = 60 minutes to awesome") I took the AngularJS TodoMVC example and converted it to using Hood.ie for data storage and making it multi-user in the process. I was pretty impressed. Not with myself - but rather that despite myself, the task wasn't too bad.
 
 But there is this other kinda popular front-end MVC framework: [EmberJS](http://emberjs.com/ "This is where EmberJS comes from"). I was curious about Ember so I did a little reading. Watched a few videos. Witnessed an [absolute smackdown](http://vimeo.com/68215606 "Set aside an hour to watch this. "). Go watch that. It's better than my blog post - I promise you that.
 
-#### The code and sample app
+## The code and sample app
 
 The code is available here: [https://github.com/bubbafat/hoodietodoemberjs](https://github.com/bubbafat/hoodietodoemberjs "This is where I put up a bunch of embarrassing hacks")
 
 And there is a running version here: [http://bubbafat.github.io/hoodietodoemberjs/](http://bubbafat.github.io/hoodietodoemberjs/ "Github is the seriously the best")
 
-### Wait ... a running version? Like with hood.ie and everything?
+## Wait ... a running version? Like with hood.ie and everything?
 
 Yeah. I setup a hood.ie server on one of those $5 Digital Ocean systems they have been ad-spamming me about. Like they said, it took about 55 seconds to setup. Pretty slick.
 
 _Oh, funny story ... Bank of America locked my debit card after running the Digital Ocean charge. Apparently using Digital Ocean is a fraud signal._
 
-### So what did I do?
+## So what did I do?
 
 It came down to a few things.
 
@@ -103,7 +103,7 @@ init: function() {
 },
 ````
 
-### Conclusions?
+## Conclusions?
 
 At first I thought the port to EmberJS was more difficult than with Angular. I even said so.
 
@@ -122,6 +122,6 @@ So I'm struggling to get up to speed on that. Spelunking through unfamiliar code
 
 **Angular**: really quickly solve my immediate problem once. **Ember**: moderately quickly solve everyone's problem, ever.
 
-I think Rob Conery says it pretty well in the video I linked earlier. [Here](http://vimeo.com/68215606#t=3303 "His soul has been crushed here."). Steep curve. Big payoff.
+I think Rob Conery says it pretty well in the video I linked earlier. [Here's that moment in the video](http://vimeo.com/68215606#t=3303 "His soul has been crushed here."). Steep curve. Big payoff.
 
 At the end of the day these are both pretty trivial examples. I changed 30 lines of code and then wrote like 1400 words talking about it.

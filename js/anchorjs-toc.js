@@ -1,5 +1,10 @@
 anchors.options.visible = 'always';
-anchors.add('h2, h3');
+// Only headings inside an article, and not the minor ones marked .no-toc
+anchors.add('.single-post h2, .single-post h3:not(.no-toc)');
+anchors.elements.forEach(function (el) {
+	var link = el.querySelector('.anchorjs-link');
+	if (link) link.setAttribute('aria-label', 'Link to this section: ' + el.textContent.trim());
+});
 generateTableOfContents(anchors.elements);
 
 // External code for generating a simple dynamic Table of Contents

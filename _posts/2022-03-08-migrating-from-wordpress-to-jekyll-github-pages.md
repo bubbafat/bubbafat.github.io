@@ -130,8 +130,8 @@ My domain is registered through [namecheap.com](https://namecheap.com) and used 
 
 1. Change the DNS on namecheap back to their BasicDNS setting
 2. Removed the domain from Cloud Flare
-3. Create a CNAME record as described [here](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
-4. Create the 4 A Record entries defined [here](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
+3. Create a CNAME record as described in [GitHub's custom domain guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
+4. Create the 4 A Record entries defined in [the same GitHub guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
 5. Wait about an hour for everything to update
 
 Once this was done [{{ site.url }}]({{ site.url }}) began properly serving the Jekyll content.
@@ -186,7 +186,7 @@ categories:
 
 The idea is that this is the "Programming" category and the "Erlang" sub-category.
 
-Then I used the idea for categorized post lists described [here](https://blog.webjeda.com/jekyll-categories/).  But that displays every post for every category.  I made some changes.
+Then I used the idea for categorized post lists described in [this Jekyll categories post](https://blog.webjeda.com/jekyll-categories/).  But that displays every post for every category.  I made some changes.
 
 For example my page title is:
 

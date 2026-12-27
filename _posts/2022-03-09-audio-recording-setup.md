@@ -9,7 +9,7 @@ featured_image: '/images/projects/recording/dbx286s.webp'
 I do a meaningful amount of audio recording for personal and professional projects - notably my work with Pluralsight. When this topic comes up one of the first questions is usually "What is your setup like" so I thought it might be useful (for myself, even) to document my current configuration. I'll try and keep this up to date over time.
 
 
-<h3>Signal Chain</h3>
+<h2>Signal Chain</h2>
 
 | Device | Connects To |
 |--------|-------------|
@@ -21,7 +21,7 @@ I do a meaningful amount of audio recording for personal and professional projec
 | Cables | Sweetwater 1/4" TRS |
 
 
-<h3>Computer</h3>
+<h2>Computer</h2>
 
 | Part | Model |
 |------|-------|
@@ -43,7 +43,7 @@ I do a meaningful amount of audio recording for personal and professional projec
 
 Also a 2017 Macbook Pro.
 
-<h3>Physical Space</h3>
+<h2>Physical Space</h2>
 
 ![Photo of my working space - desk, monitors and microphone](/images/projects/recording/room.webp)
 

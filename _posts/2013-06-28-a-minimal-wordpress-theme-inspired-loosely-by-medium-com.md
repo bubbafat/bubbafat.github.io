@@ -9,13 +9,13 @@ categories:
 
 _Update:_ The theme code (such as it is) is available on [GitHub](https://github.com/bubbafat/SimplyReadable).
 
-### Medium is beautiful. This is not.
+## Medium is beautiful. This is not.
 
 When I first saw [Medium.com](http://medium.com) I was blown away. The large, readable, fonts on an uncluttered canvas were not just aesthetically pleasing but much easier to read than most other blogs. Looking deeper, though, it did not take long to realize that the true value of Medium was not simply the design but the quality of the content. Not just anyone can write for Medium. The bar has been set high and it shows. The signal/noise ratio is exceptional.
 
 When linked from Twitter, I am significantly more likely to read something on Medium than most other sites.
 
-#### I know my place in this relationship
+### I know my place in this relationship
 
 My relationship with Medium is, and will likely remain, that of an information consumer. However, that does not mean I shouldn't create content nor does it mean my content must be ugly or hard to read. To that end I spent a little time last night working on a very (VERY) basic WordPress theme that is somewhat Medium-ish but not really. Prior to last night I had never looked at the structure of a WP template and I am not a php developer (in fact, this is probably the most I've ever used it). Needless to say this is not meant to be a general purpose theme. It is something that I am working on for me. 
 
