@@ -3,6 +3,7 @@ title: "Disney Tower of Terror 10-miler (Redux)"
 date: "2014-02-19"
 categories: 
   - "running"
+description: "I'm running the Disney Tower of Terror 10-miler again. My 32-week plan: a 10k training program first, then building up to ten miles."
 ---
 
 Back in 2012 I [trained for]({{ site.url }}/blog/disneys-twilight-zone-tower-of-terror-10-miler-training-plan) (and ran) the [Disney Tower of Terror 10-miler](http://www.rundisney.com/tower-of-terror-10-miler/).

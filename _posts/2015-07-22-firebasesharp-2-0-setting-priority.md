@@ -3,6 +3,7 @@ title: "FirebaseSharp 2.0 - Setting Priority"
 date: "2015-07-22"
 categories: 
   - "Programming#Firebase"
+description: "Setting Firebase item priorities from .NET with FirebaseSharp 2.0, then reading them back and ordering by them."
 ---
 
 Since we can [order by priority]({{ site.url }}/blog/firebasesharp-2-0-orderbypriority), it sure would be nice to be able to set priorities with FirebaseSharp.

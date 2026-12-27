@@ -4,6 +4,7 @@ date: "2015-08-05"
 categories: 
   - "Programming#Firebase"
 featured_image: '/images/archive/FirebaseSharp-2.0-Transit-Demo.webp'
+description: "Building a WPF app that shows San Francisco Muni buses moving in real time, using Firebase's open transit data, FirebaseSharp 2 and GMap.NET."
 ---
 
 Firebase provides a few [open data sets](https://www.firebase.com/docs/open-data/), one of which is the [Transit](https://publicdata-transit.firebaseio.com/) data set. This data set includes real-time information about municipal transit systems - for example the [San Francisco Municipal](https://publicdata-transit.firebaseio.com/sf-muni) transit system.

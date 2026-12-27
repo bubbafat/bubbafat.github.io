@@ -3,6 +3,7 @@ title: "FirebaseSharp 2.0 - orderByPriority"
 date: "2015-07-21"
 categories: 
   - "Programming#Firebase"
+description: "How Firebase item priorities work and how to order query results by priority from .NET with FirebaseSharp 2.0."
 ---
 
 Using Firebase you can provide a priority for a data item. The JSON would look like this:

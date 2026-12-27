@@ -3,6 +3,7 @@ title: "A minimal WordPress theme inspired (loosely) by Medium.com"
 date: "2013-06-28"
 categories: 
   - "programming"
+description: "Why I built a minimal WordPress theme with large readable type on an uncluttered page, loosely inspired by Medium. Code is on GitHub."
 ---
 
 ![The bad artists imitate, the great artists steal](/images/archive/great-artists-steal.webp)

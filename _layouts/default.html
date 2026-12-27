@@ -31,19 +31,59 @@ layout: compress
 
         <link rel="alternate" type="application/atom+xml" title="{{ site.data.settings.basic_settings.site_title }}" href="{{ '/feed.xml' | relative_url }}">
 
-	<title>{% if page.url == "/" %}{{ site.data.settings.basic_settings.site_title }} – {{ page.title }}{% else %}{{ page.title }} – {{ site.data.settings.basic_settings.site_title }}{% endif %}</title>
-	<meta name="description" content="{{ page.description | strip_html | xml_escape }}">
+	{% comment %} One title and description per page, used by every tag below {% endcomment %}
+	{% assign site_title = site.data.settings.basic_settings.site_title %}
+	{% assign author_name = site.data.settings.header_settings.name %}
+	{% if paginator and paginator.page > 1 %}
+		{% capture seo_title %}Blog posts, page {{ paginator.page }} of {{ paginator.total_pages }} – {{ author_name }}{% endcapture %}
+		{% capture seo_description %}Page {{ paginator.page }} of {{ paginator.total_pages }} of how-tos and notes from {{ author_name }}: Raspberry Pi projects, 3D printing, workshop fixes, and code.{% endcapture %}
+	{% elsif page.url == "/" %}
+		{% capture seo_title %}{{ author_name }} – Raspberry Pi, 3D Printing and DIY How-Tos{% endcapture %}
+		{% assign seo_description = page.description %}
+	{% else %}
+		{% capture seo_title %}{{ page.title }} – {{ site_title }}{% endcapture %}
+		{% assign seo_excerpt = page.excerpt | strip_html | strip_newlines | truncate: 160 %}
+		{% assign seo_description = page.description | default: seo_excerpt %}
+	{% endif %}
+	{% assign seo_description = seo_description | strip_html | strip %}
+
+	<title>{{ seo_title }}</title>
+	<meta name="description" content="{{ seo_description | xml_escape }}">
+	{% unless page.url == "/404.html" %}
+	<link rel="canonical" href="{{ page.url | absolute_url }}">
+	{% endunless %}
 
 	<!-- Twitter Card -->
 	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:title" content="{% if page.url == "/" %}{{ site.data.settings.basic_settings.site_title }} – {{ page.title }}{% else %}{{ page.title }} – {{ site.data.settings.basic_settings.site_title }}{% endif %}">
-	<meta name="twitter:description" content="{{ page.description | strip_html | xml_escape }}">
+	<meta name="twitter:title" content="{{ seo_title | xml_escape }}">
+	<meta name="twitter:description" content="{{ seo_description | xml_escape }}">
 	<meta name="twitter:image:src" content="{{ page.featured_image | absolute_url }}">
 
 	<!-- Facebook OpenGraph -->
-	<meta property="og:title" content="{% if page.url == "/" %}{{ site.data.settings.basic_settings.site_title }} – {{ page.title }}{% else %}{{ page.title }} – {{ site.data.settings.basic_settings.site_title }}{% endif %}" />
-	<meta property="og:description" content="{{ page.description | strip_html | xml_escape }}" />
+	<meta property="og:title" content="{{ seo_title | xml_escape }}" />
+	<meta property="og:description" content="{{ seo_description | xml_escape }}" />
 	<meta property="og:image" content="{{ page.featured_image | absolute_url }}" />
+	<meta property="og:type" content="{% if page.collection == 'posts' %}article{% else %}website{% endif %}" />
+	{% unless page.url == "/404.html" %}
+	<meta property="og:url" content="{{ page.url | absolute_url }}" />
+	{% endunless %}
+
+	{% if page.collection == 'posts' %}
+	<!-- Tells search engines this page is an article, who wrote it and when -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "BlogPosting",
+		"headline": {{ page.title | jsonify }},
+		"description": {{ seo_description | jsonify }},
+		"datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+		"dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
+		{% if page.featured_image %}"image": {{ page.featured_image | absolute_url | jsonify }},{% endif %}
+		"author": { "@type": "Person", "name": {{ author_name | jsonify }}, "url": {{ "/" | absolute_url | jsonify }} },
+		"mainEntityOfPage": {{ page.url | absolute_url | jsonify }}
+	}
+	</script>
+	{% endif %}
 
 	{% if site.data.settings.font_settings.font_url %}
 	    <!-- https://pagespeedchecklist.com/asynchronous-google-fonts -->
@@ -110,7 +150,7 @@ layout: compress
 	
 	<main id="main" class="page" tabindex="-1">
 
-		<div class="page__content" data-page-title="{% if page.url == '/' %}{{ site.data.settings.basic_settings.site_title }} – {{ page.title }}{% else %}{{ page.title }} – {{ site.data.settings.basic_settings.site_title }}{% endif %}">
+		<div class="page__content" data-page-title="{{ seo_title | xml_escape }}">
 
 			{{ content }}
 
@@ -135,9 +175,8 @@ layout: compress
 	{{ site.data.settings.advanced_settings.footer_js }}
 	{% endif %}
 
-	{% assign dcurl = page.url | downcase %}
-	{% if dcurl contains "/blog/" %}
-	  {% include breadcrumbs.html section='blog' title=page.title %}
+	{% if page.collection == 'posts' %}
+	  {% include breadcrumbs.html title=page.title %}
 	{% endif %}
 
 </body>

@@ -2,7 +2,7 @@
 title: 'Training Content I''m Working On'
 subtitle: 'Information about any training content I am currently working on, have finished, or abandoned'
 date: 2022-03-09
-description: 'My current training content'
+description: "My Pluralsight courses: StringBuilder Internals and Algorithms and Data Structures parts 1 and 2, with what each one covers."
 featured_image: '/images/projects/training/screenshot.webp'
 ---
 

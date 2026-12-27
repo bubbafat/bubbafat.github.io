@@ -2,6 +2,7 @@
 title: "Twilio Web API nuget package released"
 date: "2014-03-20"
 featured_image: '/images/archive/twilio-plus-webapi.webp'
+description: "A NuGet package that makes Twilio's helpers work with ASP.NET Web API: a controller base class and a compatible request validation attribute."
 ---
 
 Every time I start creating a Twilio Web API application I always get a little frustrated. It's not that using their API is hard - it certainly isn't. Rather, their API does not play well with ASP.NET Web API.

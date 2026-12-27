@@ -4,6 +4,7 @@ date: "2015-07-21"
 categories: 
   - "Programming#Firebase"
 featured_image: '/images/archive/thistallblack.webp'
+description: "Using StartAt in FirebaseSharp 2.0 to limit sorted Firebase query results to values at or above a given value."
 ---
 
 Today we'll look at the StartAt method on the new FirebaseSharp 2.0 library.

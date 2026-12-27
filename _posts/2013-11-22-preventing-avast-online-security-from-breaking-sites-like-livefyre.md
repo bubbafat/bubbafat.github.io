@@ -1,6 +1,7 @@
 ---
 title: "Preventing avast! Online Security from breaking sites like LiveFyre"
 date: "2013-11-22"
+description: "LiveFyre comments stalled because the avast! Online Security extension blocks social scripts. Turning off one option fixes it."
 ---
 
 There was some feedback left on the [Algorithms and Data Structures (Part 2)](http://pluralsight.com/training/Courses/TableOfContents/ads2) course today and I wanted to visit the course [discussion page](http://pluralsight.com/training/Courses/Discussion/ads2) to respond.

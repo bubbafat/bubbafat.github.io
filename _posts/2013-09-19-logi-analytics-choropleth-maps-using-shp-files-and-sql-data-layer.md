@@ -6,6 +6,7 @@ categories:
   - "logi-analytics"
   - "programming"
 featured_image: '/images/archive/logi-us-states.webp'
+description: "Step by step: load a US Census shape file into SQL Server and use a SQL data layer to draw colored regions on a Logi Analytics Google map."
 ---
 
 Logi Analytics has good support for rendering data on google maps however the documentation is very biased to using KML or GPX files. In this post we'll walk through using a SQL data layer to render regions with a data point on the google map. I assume you have SQL Server 2008 R2 or newer. If you don't the post is still relevant but the specific commands might not work.

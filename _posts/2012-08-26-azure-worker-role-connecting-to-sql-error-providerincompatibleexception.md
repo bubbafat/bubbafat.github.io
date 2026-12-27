@@ -1,6 +1,7 @@
 ---
 title: "Azure Worker Role connecting to SQL error ProviderIncompatibleException"
 date: "2012-08-26"
+description: "ProviderIncompatibleException from an Azure worker role using Entity Framework: the app.config transform wasn't applied, so the connection string was wrong."
 ---
 
 I ran into an issue where connecting my Azure worker role to my Azure SQL database was failing with the exception type ProviderIncompatibleException and the message “An error occurred while getting provider information from the database. This can be caused by Entity Framework using an incorrect connection string.”

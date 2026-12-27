@@ -3,6 +3,7 @@ title: "Adding a custom protocol to Firefox for easy Erlang docs"
 date: "2009-07-04"
 categories: 
   - "Programming#Erlang"
+description: "How I added an erlang:// protocol handler to Firefox so typing erlang://lists opens the matching Erlang documentation page."
 ---
 
 To make getting to the Erlang docs a bit quicker I added a custom protocol handler to firefox so when I go to:

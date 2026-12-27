@@ -3,6 +3,7 @@ title: "Project Euler Problem 33 Explained"
 date: "2012-07-20"
 categories: 
   - "Programming#Misc"
+description: "Project Euler problem 33 is worded confusingly. Here is what the digit-cancelling fractions problem is really asking, line by line."
 ---
 
 I haven’t been blogging about each answer but I wanted to say something about problem 33 because the wording of the problem is very confusing.

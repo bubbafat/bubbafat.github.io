@@ -1,6 +1,7 @@
 ---
 title: "Trying to identify this Abbey Road LP"
 date: "2010-05-08"
+description: "Photos and matrix numbers from my Apple SO-383 pressing of Abbey Road, posted to work out which variation of the LP it is."
 ---
 
 I know there are many variations in the Abbey Road LP – I’m trying to track down which I have.

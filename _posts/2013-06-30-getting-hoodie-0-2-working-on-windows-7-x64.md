@@ -3,6 +3,7 @@ title: "Getting Hoodie 0.2 working on Windows 7 (x64)"
 date: "2013-06-30"
 categories: 
   - "hoodie"
+description: "The errors I hit installing Hoodie 0.2 on 64-bit Windows 7, including the missing mkdir and CouchDB not being found, and how to get past each."
 ---
 
 ![Browser showing the Hoodie todo playground app running at 127.0.0.1:6001](/images/archive/ErHLRj7.webp)

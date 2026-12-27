@@ -3,6 +3,7 @@ title: "Converting the Erlang directory walker to multi-process design"
 date: "2009-06-30"
 categories: 
   - "Programming#Erlang"
+description: "Reworking a simple Erlang file system walker into two processes, one that walks the tree and one that visits each item found."
 ---
 
 In my [previous post]({{ site.url }}/blog/walking-the-directory-tree-in-erlang) I wrote a simple file system walker using Erlang for the purposes of getting my head around the syntax. To start thinking more in an Erlang mindset (though in a _very_ contrived manner) in this post I convert the file system walker to use two processes. The first process ("walk") performs the file system walking and the second ("visit") processes each found item (i.e. prints the full item path name).

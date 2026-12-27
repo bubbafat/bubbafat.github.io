@@ -3,6 +3,7 @@ title: "Using log4net ADONetAppender on Azure with an MVC4 app (and probably oth
 date: "2012-08-21"
 categories: 
   - "Programming#Misc"
+description: "Three steps to log from an MVC4 app to an Azure SQL database with log4net's ADONetAppender: get log4net, create the table, update web.config."
 ---
 
 There are three setup steps:

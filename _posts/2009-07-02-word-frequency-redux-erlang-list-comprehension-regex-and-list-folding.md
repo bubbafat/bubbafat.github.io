@@ -3,6 +3,7 @@ title: "Word frequency redux - Erlang list comprehension, regex and list folding
 date: "2009-07-02"
 categories: 
   - "Programming#Erlang"
+description: "Improving an Erlang word frequency counter with a list comprehension, a simpler regular expression, and a list fold."
 ---
 
 [Sean Cribbs](http://seancribbs.com/) was nice enough to a pair of changes I could make to my [word frequency counter]({{ site.url }}/blog/finding-word-frequencies-using-erlang) from last time.

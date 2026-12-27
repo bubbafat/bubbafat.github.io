@@ -3,6 +3,7 @@ title: "Finding word frequencies using Erlang"
 date: "2009-07-02"
 categories: 
   - "Programming#Erlang"
+description: "Counting word frequencies in a text file with Erlang, using basic file and string operations, gb_trees, and tail recursion."
 ---
 
 [Here's a follow-up post that provides a better implementation.]({{ site.url }}/blog/word-frequency-redux-erlang-list-comprehension-regex-and-list-folding)

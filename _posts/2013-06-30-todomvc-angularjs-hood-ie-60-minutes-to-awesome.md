@@ -3,6 +3,7 @@ title: "TodoMVC (AngularJS) + Hood.ie = 60 minutes to awesome"
 date: "2013-06-30"
 categories: 
   - "hoodie"
+description: "Converting the AngularJS TodoMVC sample to store its data in Hood.ie, making it multi-user in about an hour."
 ---
 
 ## Hood.ie + TodoMVC - For More Best Power!
